@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\caption{Stage-2 context budget ($K$) scaling across three random seeds (42, 1042, 2042) alongside standardized idle RX~7800~XT inference cost (Prospective~2024 split, 9,486 query rows; 1 warmup plus 3 timed repeats). Bold denotes the joint primary context selection ($K^*_{\text{joint}} = \text{Full}$); $50\text{K}$ is not significantly different from Full on LOYO ($p_{\text{loc,Holm}}=0.1466$) and meets a post-hoc equivalence margin ($\delta=-0.01$) on LOYO, but trails Full on LGO-5 ($p_{\text{loc,Holm}}=0.0039$).}
+\label{tab:scaling_timing}
+\scriptsize
+\setlength{\tabcolsep}{1.3pt}
+\begin{tabular}{@{}l c S[table-format=2.2] *{6}{c}@{}}
+\toprule
+& \multicolumn{2}{c}{\textbf{Std.\ Cost$^*$}} & \multicolumn{2}{c}{\textbf{LGO-5 (Primary)}} & \multicolumn{2}{c}{\textbf{LOYO (Primary)}} & \multicolumn{2}{c}{\textbf{Prosp.\ 2024 (Desc.)}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+\textbf{$K$} & {Time (s)} & {VRAM} & {TS $r_{\text{env}}$} & {MM $r_{\text{env}}$} & {TS $r_{\text{env}}$} & {MM $r_{\text{env}}$} & {TS $r_{\text{env}}$} & {MM $r_{\text{env}}$} \\
+\midrule
+1K & $28.6{\pm}0.1$ & 6.13 & $0.2103{\pm}0.0084$ & $0.2238{\pm}0.0077$ & $0.1737{\pm}0.0159$ & $0.2031{\pm}0.0071$ & $0.1893{\pm}0.0181$ & $0.2397{\pm}0.0467$ \\
+3K & $53.7{\pm}0.5$ & 8.24 & $0.2748{\pm}0.0036$ & $0.2836{\pm}0.0007$ & $0.2313{\pm}0.0064$ & $0.2454{\pm}0.0084$ & $0.2341{\pm}0.0270$ & $0.2700{\pm}0.0359$ \\
+10K & $77.1{\pm}0.4$ & 9.62 & $0.3350{\pm}0.0048$ & $0.3444{\pm}0.0028$ & $0.2857{\pm}0.0028$ & $0.2981{\pm}0.0038$ & $0.3040{\pm}0.0243$ & $0.2953{\pm}0.0410$ \\
+25K & $195.5{\pm}0.7$ & 11.13 & $0.3806{\pm}0.0012$ & $0.3769{\pm}0.0024$ & $0.3246{\pm}0.0031$ & $0.3296{\pm}0.0022$ & $0.3186{\pm}0.0253$ & $0.3246{\pm}0.0198$ \\
+50K & $651.4{\pm}34.7$ & 13.53 & $0.4024{\pm}0.0008$ & $0.3959{\pm}0.0019$ & $0.3454{\pm}0.0007$ & $0.3439{\pm}0.0021$ & $0.3073{\pm}0.0114$ & $0.3360{\pm}0.0183$ \\
+\textbf{Full} & $816.9{\pm}55.6$ & 7.99 & \textbf{$0.4104{\pm}0.0009$} & \textbf{$0.4050{\pm}0.0018$} & \textbf{$0.3497{\pm}0.0011$} & \textbf{$0.3485{\pm}0.0036$} & \textbf{$0.2632{\pm}0.0158$} & \textbf{$0.3263{\pm}0.0078$} \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{minipage}{\textwidth}\scriptsize
+$^*$Standardized per-split timing measured on an idle 16\,GB RX~7800~XT (2024 split, 9,486 queries). Fixed per-fold overheads: Stage-1 Macro-Env TabICLv2 requires $1.49\pm0.02$\,s (1.22\,GB VRAM); Stage-2A daily-weather 1D-CNN encoder (MM only) requires $99.81\pm0.20$\,s (0.32\,GB VRAM). On this 16\,GB GPU, $50\text{K}$ reaches $13.53$\,GB VRAM near device saturation, causing superlinear slowdown from $25\text{K}$ ($195.5$\,s) to $50\text{K}$ ($651.4$\,s, $3.33\times$). At Full (107,941 rows), hardware-adaptive disk offloading lowers peak VRAM to $7.99$\,GB, making Full only $1.25\times$ slower than $50\text{K}$ ($816.9$\,s); this ratio and trigger threshold are specific to this hardware tier.
+\end{minipage}
+\end{table}

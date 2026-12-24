@@ -1,0 +1,201 @@
+{
+  "mean_env_r": 0.1939952813730581,
+  "std_env_r": 0.16756119621095855,
+  "median_env_r": 0.1707483436399938,
+  "mean_env_spearman": 0.176083121196999,
+  "mean_env_rmse": 2.7202554221887016,
+  "std_env_rmse": 1.1509522375944907,
+  "mean_ndcg_at_10": 0.6722077063242231,
+  "mean_top10_hit_rate": 0.16406088070877273,
+  "n_envs_eval": 272,
+  "n_const_envs": 0,
+  "global_r": 0.3825926337028869,
+  "global_rmse": 2.9278094326418187,
+  "global_mae": 2.316933391093457,
+  "global_r2": 0.03389833672706055,
+  "n_rows": 107941,
+  "n_envs": 272,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.1251624803369808,
+      "std_env_r": 0.2991887344473869,
+      "median_env_r": 0.11558455304885913,
+      "mean_env_spearman": 0.1356858536920871,
+      "mean_env_rmse": 2.71088939064591,
+      "std_env_rmse": 1.2782712906332492,
+      "mean_ndcg_at_10": 0.7142748684917326,
+      "mean_top10_hit_rate": 0.15640226578331576,
+      "n_envs_eval": 156,
+      "n_const_envs": 0,
+      "global_r": 0.34032819043142504,
+      "global_rmse": 2.8562692995920065,
+      "global_mae": 2.249907481561451,
+      "global_r2": 0.05406389111410237,
+      "n_rows": 14993,
+      "n_envs": 213
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.20678810317433408,
+      "std_env_r": 0.1715348266021973,
+      "median_env_r": 0.1757179010136093,
+      "mean_env_spearman": 0.18694172721865102,
+      "mean_env_rmse": 2.717414679486228,
+      "std_env_rmse": 1.1590202796405331,
+      "mean_ndcg_at_10": 0.6750573065732446,
+      "mean_top10_hit_rate": 0.1620350836532134,
+      "n_envs_eval": 272,
+      "n_const_envs": 0,
+      "global_r": 0.3868261497167133,
+      "global_rmse": 2.9391861421876517,
+      "global_mae": 2.327745021915135,
+      "global_r2": 0.025008423802940216,
+      "n_rows": 92948,
+      "n_envs": 272
+    }
+  },
+  "benchmark": "loyo",
+  "model": "neural_tabicl",
+  "fit_time_sec": 1153.65,
+  "fold_details": [
+    {
+      "best_encoder_epoch": 19,
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2014",
+      "fit_sec": 115.65
+    },
+    {
+      "best_encoder_epoch": 1,
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2015",
+      "fit_sec": 104.29
+    },
+    {
+      "best_encoder_epoch": 12,
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2016",
+      "fit_sec": 111.52
+    },
+    {
+      "best_encoder_epoch": 8,
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2017",
+      "fit_sec": 98.59
+    },
+    {
+      "best_encoder_epoch": 1,
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2018",
+      "fit_sec": 115.65
+    },
+    {
+      "best_encoder_epoch": 3,
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2019",
+      "fit_sec": 123.39
+    },
+    {
+      "best_encoder_epoch": 19,
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2020",
+      "fit_sec": 134.38
+    },
+    {
+      "best_encoder_epoch": 7,
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2021",
+      "fit_sec": 122.05
+    },
+    {
+      "best_encoder_epoch": 7,
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2022",
+      "fit_sec": 116.09
+    },
+    {
+      "best_encoder_epoch": 1,
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2023",
+      "fit_sec": 106.87
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+benchmark,model,mean_env_r,std_env_r,mean_env_spearman,mean_env_rmse,global_r,global_rmse,ndcg_at_10,top10_hit_rate,CV0_env_r,CV00_env_r,fit_time_sec
+prospective_2024,tabicl_twostage_ortho,0.3257,0.0856,0.2571,2.7558,0.5356,2.8873,0.6526,0.157,0.5556,0.2115,234.19

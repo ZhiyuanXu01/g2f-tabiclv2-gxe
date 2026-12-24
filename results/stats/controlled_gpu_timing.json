@@ -1,0 +1,285 @@
+{
+  "device": "AMD Radeon RX 7800 XT",
+  "summary": [
+    {
+      "stage": "stage1_macro_env_tabicl",
+      "context_label": "272_envs",
+      "context_rows": 272,
+      "n_repeats": 3,
+      "fit_sec_mean": 1.03,
+      "fit_sec_std": 0.03,
+      "predict_sec_mean": 0.47,
+      "predict_sec_std": 0.01,
+      "total_sec_mean": 1.49,
+      "total_sec_std": 0.02,
+      "peak_vram_gb_mean": 1.22,
+      "peak_vram_gb_std": 0.0
+    },
+    {
+      "stage": "stage2a_multimodal_encoder",
+      "context_label": "full_train_108k",
+      "context_rows": 107941,
+      "n_repeats": 3,
+      "fit_sec_mean": 99.81,
+      "fit_sec_std": 0.2,
+      "predict_sec_mean": 0.0,
+      "predict_sec_std": 0.0,
+      "total_sec_mean": 99.81,
+      "total_sec_std": 0.2,
+      "peak_vram_gb_mean": 0.321,
+      "peak_vram_gb_std": 0.0
+    },
+    {
+      "stage": "stage2b_tabicl_n8",
+      "context_label": "1K",
+      "context_rows": 1000,
+      "n_repeats": 3,
+      "fit_sec_mean": 1.42,
+      "fit_sec_std": 0.02,
+      "predict_sec_mean": 27.18,
+      "predict_sec_std": 0.05,
+      "total_sec_mean": 28.59,
+      "total_sec_std": 0.06,
+      "peak_vram_gb_mean": 6.126,
+      "peak_vram_gb_std": 0.0
+    },
+    {
+      "stage": "stage2b_tabicl_n8",
+      "context_label": "3K",
+      "context_rows": 3000,
+      "n_repeats": 3,
+      "fit_sec_mean": 1.66,
+      "fit_sec_std": 0.08,
+      "predict_sec_mean": 52.02,
+      "predict_sec_std": 0.55,
+      "total_sec_mean": 53.68,
+      "total_sec_std": 0.52,
+      "peak_vram_gb_mean": 8.244,
+      "peak_vram_gb_std": 0.0
+    },
+    {
+      "stage": "stage2b_tabicl_n8",
+      "context_label": "10K",
+      "context_rows": 10000,
+      "n_repeats": 3,
+      "fit_sec_mean": 2.48,
+      "fit_sec_std": 0.02,
+      "predict_sec_mean": 74.63,
+      "predict_sec_std": 0.42,
+      "total_sec_mean": 77.11,
+      "total_sec_std": 0.43,
+      "peak_vram_gb_mean": 9.616,
+      "peak_vram_gb_std": 0.0
+    },
+    {
+      "stage": "stage2b_tabicl_n8",
+      "context_label": "25K",
+      "context_rows": 25000,
+      "n_repeats": 3,
+      "fit_sec_mean": 3.87,
+      "fit_sec_std": 0.17,
+      "predict_sec_mean": 191.64,
+      "predict_sec_std": 0.51,
+      "total_sec_mean": 195.51,
+      "total_sec_std": 0.68,
+      "peak_vram_gb_mean": 11.131,
+      "peak_vram_gb_std": 0.0
+    },
+    {
+      "stage": "stage2b_tabicl_n8",
+      "context_label": "50K",
+      "context_rows": 50000,
+      "n_repeats": 3,
+      "fit_sec_mean": 6.37,
+      "fit_sec_std": 0.3,
+      "predict_sec_mean": 645.03,
+      "predict_sec_std": 34.99,
+      "total_sec_mean": 651.4,
+      "total_sec_std": 34.7,
+      "peak_vram_gb_mean": 13.531,
+      "peak_vram_gb_std": 0.0
+    },
+    {
+      "stage": "stage2b_tabicl_n8",
+      "context_label": "Full",
+      "context_rows": 107941,
+      "n_repeats": 3,
+      "fit_sec_mean": 12.04,
+      "fit_sec_std": 0.72,
+      "predict_sec_mean": 804.81,
+      "predict_sec_std": 54.88,
+      "total_sec_mean": 816.86,
+      "total_sec_std": 55.58,
+      "peak_vram_gb_mean": 7.993,
+      "peak_vram_gb_std": 0.106
+    }
+  ],
+  "raw_repeats": {
+    "stage1_macro_env_tabicl": [
+      {
+        "fit_sec": 1.0,
+        "predict_sec": 0.47,
+        "total_sec": 1.47,
+        "peak_vram_gb": 1.22
+      },
+      {
+        "fit_sec": 1.05,
+        "predict_sec": 0.46,
+        "total_sec": 1.51,
+        "peak_vram_gb": 1.22
+      },
+      {
+        "fit_sec": 1.03,
+        "predict_sec": 0.47,
+        "total_sec": 1.5,
+        "peak_vram_gb": 1.22
+      }
+    ],
+    "stage2a_multimodal_encoder": [
+      {
+        "fit_sec": 99.66,
+        "predict_sec": 0.0,
+        "total_sec": 99.66,
+        "peak_vram_gb": 0.321,
+        "best_epoch": 17,
+        "ival_r": 0.3205
+      },
+      {
+        "fit_sec": 100.04,
+        "predict_sec": 0.0,
+        "total_sec": 100.04,
+        "peak_vram_gb": 0.321,
+        "best_epoch": 17,
+        "ival_r": 0.3205
+      },
+      {
+        "fit_sec": 99.72,
+        "predict_sec": 0.0,
+        "total_sec": 99.72,
+        "peak_vram_gb": 0.321,
+        "best_epoch": 17,
+        "ival_r": 0.3205
+      }
+    ],
+    "stage2b_1K": [
+      {
+        "fit_sec": 1.42,
+        "predict_sec": 27.22,
+        "total_sec": 28.64,
+        "peak_vram_gb": 6.126
+      },
+      {
+        "fit_sec": 1.4,
+        "predict_sec": 27.13,
+        "total_sec": 28.53,
+        "peak_vram_gb": 6.126
+      },
+      {
+        "fit_sec": 1.43,
+        "predict_sec": 27.18,
+        "total_sec": 28.61,
+        "peak_vram_gb": 6.126
+      }
+    ],
+    "stage2b_3K": [
+      {
+        "fit_sec": 1.75,
+        "predict_sec": 51.64,
+        "total_sec": 53.39,
+        "peak_vram_gb": 8.244
+      },
+      {
+        "fit_sec": 1.6,
+        "predict_sec": 51.78,
+        "total_sec": 53.38,
+        "peak_vram_gb": 8.244
+      },
+      {
+        "fit_sec": 1.63,
+        "predict_sec": 52.65,
+        "total_sec": 54.28,
+        "peak_vram_gb": 8.244
+      }
+    ],
+    "stage2b_10K": [
+      {
+        "fit_sec": 2.5,
+        "predict_sec": 75.08,
+        "total_sec": 77.57,
+        "peak_vram_gb": 9.616
+      },
+      {
+        "fit_sec": 2.46,
+        "predict_sec": 74.25,
+        "total_sec": 76.71,
+        "peak_vram_gb": 9.616
+      },
+      {
+        "fit_sec": 2.47,
+        "predict_sec": 74.57,
+        "total_sec": 77.04,
+        "peak_vram_gb": 9.616
+      }
+    ],
+    "stage2b_25K": [
+      {
+        "fit_sec": 3.74,
+        "predict_sec": 191.33,
+        "total_sec": 195.08,
+        "peak_vram_gb": 11.131
+      },
+      {
+        "fit_sec": 4.06,
+        "predict_sec": 192.23,
+        "total_sec": 196.29,
+        "peak_vram_gb": 11.131
+      },
+      {
+        "fit_sec": 3.8,
+        "predict_sec": 191.36,
+        "total_sec": 195.16,
+        "peak_vram_gb": 11.131
+      }
+    ],
+    "stage2b_50K": [
+      {
+        "fit_sec": 6.71,
+        "predict_sec": 611.64,
+        "total_sec": 618.35,
+        "peak_vram_gb": 13.531
+      },
+      {
+        "fit_sec": 6.13,
+        "predict_sec": 681.42,
+        "total_sec": 687.55,
+        "peak_vram_gb": 13.531
+      },
+      {
+        "fit_sec": 6.27,
+        "predict_sec": 642.02,
+        "total_sec": 648.29,
+        "peak_vram_gb": 13.531
+      }
+    ],
+    "stage2b_Full": [
+      {
+        "fit_sec": 12.88,
+        "predict_sec": 865.35,
+        "total_sec": 878.24,
+        "peak_vram_gb": 8.113
+      },
+      {
+        "fit_sec": 11.61,
+        "predict_sec": 758.31,
+        "total_sec": 769.93,
+        "peak_vram_gb": 7.957
+      },
+      {
+        "fit_sec": 11.64,
+        "predict_sec": 790.78,
+        "total_sec": 802.42,
+        "peak_vram_gb": 7.91
+      }
+    ]
+  }
+}

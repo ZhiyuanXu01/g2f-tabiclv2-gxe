@@ -1,0 +1,106 @@
+{
+  "mean_env_r": 0.40631024841673963,
+  "std_env_r": 0.19173151819787573,
+  "median_env_r": 0.4192396218087475,
+  "mean_env_spearman": 0.3774636835379355,
+  "mean_env_rmse": 2.4132212564226903,
+  "std_env_rmse": 1.1358010641189038,
+  "mean_ndcg_at_10": 0.730105964296745,
+  "mean_top10_hit_rate": 0.2553768577636987,
+  "n_envs_eval": 272,
+  "n_const_envs": 0,
+  "global_r": 0.46674341799592406,
+  "global_rmse": 2.6459971380624663,
+  "global_mae": 2.0587634154477152,
+  "global_r2": 0.2109292247272102,
+  "n_rows": 107941,
+  "n_envs": 272,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.09757017788178657,
+      "std_env_r": 0.23210735731364823,
+      "median_env_r": 0.13842862604930867,
+      "mean_env_spearman": 0.1284904036777055,
+      "mean_env_rmse": 1.9398991681920776,
+      "std_env_rmse": 0.8169240710346652,
+      "mean_ndcg_at_10": 0.7613421668557001,
+      "mean_top10_hit_rate": 0.16346153846153846,
+      "n_envs_eval": 13,
+      "n_const_envs": 0,
+      "global_r": 0.1440659199361804,
+      "global_rmse": 1.9975470889828688,
+      "global_mae": 1.5646835220561308,
+      "global_r2": -0.15051507779505324,
+      "n_rows": 425,
+      "n_envs": 28
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.4088072280923305,
+      "std_env_r": 0.19164278916057775,
+      "median_env_r": 0.4239753824351705,
+      "mean_env_spearman": 0.3805273226809276,
+      "mean_env_rmse": 2.4171319945408176,
+      "std_env_rmse": 1.1393501666703203,
+      "mean_ndcg_at_10": 0.7305873996412873,
+      "mean_top10_hit_rate": 0.2567717229049751,
+      "n_envs_eval": 272,
+      "n_const_envs": 0,
+      "global_r": 0.4672623088080923,
+      "global_rmse": 2.648245354484363,
+      "global_mae": 2.0607164638748463,
+      "global_r2": 0.211481149525526,
+      "n_rows": 107516,
+      "n_envs": 272
+    }
+  },
+  "benchmark": "lolo",
+  "model": "ortho_mm_lgbm",
+  "fit_time_sec": 478.11,
+  "fold_details": [
+    {
+      "fold": "fold_0",
+      "encoder_device": "cuda:AMD Radeon RX 7800 XT",
+      "best_encoder_epoch": 23,
+      "ival_within_env_r": 0.3515,
+      "best_iteration": 706,
+      "n_features": 215,
+      "fit_sec": 119.75
+    },
+    {
+      "fold": "fold_1",
+      "encoder_device": "cuda:AMD Radeon RX 7800 XT",
+      "best_encoder_epoch": 19,
+      "ival_within_env_r": 0.3273,
+      "best_iteration": 673,
+      "n_features": 215,
+      "fit_sec": 111.58
+    },
+    {
+      "fold": "fold_2",
+      "encoder_device": "cuda:AMD Radeon RX 7800 XT",
+      "best_encoder_epoch": 10,
+      "ival_within_env_r": 0.3351,
+      "best_iteration": 424,
+      "n_features": 215,
+      "fit_sec": 78.89
+    },
+    {
+      "fold": "fold_3",
+      "encoder_device": "cuda:AMD Radeon RX 7800 XT",
+      "best_encoder_epoch": 6,
+      "ival_within_env_r": 0.3799,
+      "best_iteration": 540,
+      "n_features": 215,
+      "fit_sec": 62.23
+    },
+    {
+      "fold": "fold_4",
+      "encoder_device": "cuda:AMD Radeon RX 7800 XT",
+      "best_encoder_epoch": 15,
+      "ival_within_env_r": 0.3835,
+      "best_iteration": 718,
+      "n_features": 213,
+      "fit_sec": 105.67
+    }
+  ]
+}

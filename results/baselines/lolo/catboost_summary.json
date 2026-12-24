@@ -1,0 +1,501 @@
+{
+  "mean_env_r": 0.3327474564119503,
+  "std_env_r": 0.19521670809006494,
+  "median_env_r": 0.33806149018754833,
+  "mean_env_spearman": 0.30747453840270644,
+  "mean_env_rmse": 2.452404252798472,
+  "std_env_rmse": 1.1492932531708804,
+  "mean_ndcg_at_10": 0.7027682501464652,
+  "mean_top10_hit_rate": 0.21672609614396893,
+  "n_envs_eval": 272,
+  "n_const_envs": 0,
+  "global_r": 0.4336067502834315,
+  "global_rmse": 2.6939739530685842,
+  "global_mae": 2.099735620126384,
+  "global_r2": 0.18205518578225888,
+  "n_rows": 107941,
+  "n_envs": 272,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.03782692072414575,
+      "std_env_r": 0.3561667620740074,
+      "median_env_r": 0.05064415696997972,
+      "mean_env_spearman": 0.02355028791537633,
+      "mean_env_rmse": 1.8478109906085654,
+      "std_env_rmse": 0.7909301755083741,
+      "mean_ndcg_at_10": 0.7631690232582743,
+      "mean_top10_hit_rate": 0.13076923076923078,
+      "n_envs_eval": 13,
+      "n_const_envs": 0,
+      "global_r": 0.2644080992786712,
+      "global_rmse": 1.8338617399446677,
+      "global_mae": 1.4815731929330265,
+      "global_r2": 0.030313292081996845,
+      "n_rows": 425,
+      "n_envs": 28
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.33453504624327707,
+      "std_env_r": 0.1954052239427031,
+      "median_env_r": 0.33806149018754833,
+      "mean_env_spearman": 0.3093298833896169,
+      "mean_env_rmse": 2.4556913094297776,
+      "std_env_rmse": 1.1508166269489701,
+      "mean_ndcg_at_10": 0.7033214202806521,
+      "mean_top10_hit_rate": 0.21897362679336738,
+      "n_envs_eval": 272,
+      "n_const_envs": 0,
+      "global_r": 0.4338375894828825,
+      "global_rmse": 2.6968296235790317,
+      "global_mae": 2.1021791544055346,
+      "global_r2": 0.18228368650389004,
+      "n_rows": 107516,
+      "n_envs": 272
+    }
+  },
+  "benchmark": "lolo",
+  "model": "catboost",
+  "fit_time_sec": 116.86,
+  "fold_details": [
+    {
+      "best_iteration": 580,
+      "n_features": 191,
+      "top20_features": [
+        {
+          "feature": "wx_ws2m_mean",
+          "importance": 9.396386603680561
+        },
+        {
+          "feature": "Longitude",
+          "importance": 6.674765452939234
+        },
+        {
+          "feature": "wx_mid_tmin_mean",
+          "importance": 4.1193108241695695
+        },
+        {
+          "feature": "ec_pc_21",
+          "importance": 3.8261518216177572
+        },
+        {
+          "feature": "Latitude",
+          "importance": 3.7999628364200597
+        },
+        {
+          "feature": "wx_gdd_sum",
+          "importance": 3.143905814163908
+        },
+        {
+          "feature": "wx_vpd_max",
+          "importance": 2.7606611222223454
+        },
+        {
+          "feature": "wx_mid_sw_dwn_mean",
+          "importance": 2.6945689089337264
+        },
+        {
+          "feature": "ec_pc_6",
+          "importance": 2.3543911059222014
+        },
+        {
+          "feature": "ec_pc_0",
+          "importance": 2.3085366410294914
+        },
+        {
+          "feature": "ec_pc_15",
+          "importance": 2.1502587826149306
+        },
+        {
+          "feature": "ec_pc_26",
+          "importance": 2.103170019084907
+        },
+        {
+          "feature": "g_pc_1",
+          "importance": 2.015690715817992
+        },
+        {
+          "feature": "wx_early_tmax_mean",
+          "importance": 1.9451487989741822
+        },
+        {
+          "feature": "ec_pc_12",
+          "importance": 1.9428237317973094
+        },
+        {
+          "feature": "wx_qv2m_mean",
+          "importance": 1.8368998703634094
+        },
+        {
+          "feature": "ec_pc_22",
+          "importance": 1.6829320051028647
+        },
+        {
+          "feature": "g_pc_0",
+          "importance": 1.6798838576025747
+        },
+        {
+          "feature": "wx_rh2m_std",
+          "importance": 1.637184916851458
+        },
+        {
+          "feature": "wx_precip_sum",
+          "importance": 1.6278394687243607
+        }
+      ],
+      "fold": "fold_0",
+      "fit_sec": 18.48
+    },
+    {
+      "best_iteration": 1466,
+      "n_features": 191,
+      "top20_features": [
+        {
+          "feature": "wx_mid_tmin_mean",
+          "importance": 13.42613304146673
+        },
+        {
+          "feature": "Latitude",
+          "importance": 6.715470790691242
+        },
+        {
+          "feature": "wx_early_precip_sum",
+          "importance": 4.454889772424409
+        },
+        {
+          "feature": "wx_vpd_max",
+          "importance": 4.2162691214098444
+        },
+        {
+          "feature": "wx_ps_mean",
+          "importance": 3.6590065507396177
+        },
+        {
+          "feature": "wx_rh2m_std",
+          "importance": 2.9990299624188252
+        },
+        {
+          "feature": "ec_pc_12",
+          "importance": 2.266351618805642
+        },
+        {
+          "feature": "ec_pc_6",
+          "importance": 2.211565540229521
+        },
+        {
+          "feature": "ec_pc_3",
+          "importance": 1.9002340009315108
+        },
+        {
+          "feature": "cat_Treatment_clean_Standard",
+          "importance": 1.897054177088419
+        },
+        {
+          "feature": "ec_pc_25",
+          "importance": 1.821244632931633
+        },
+        {
+          "feature": "g_pc_0",
+          "importance": 1.681698929215901
+        },
+        {
+          "feature": "wx_late_gdd_sum",
+          "importance": 1.5809659314742268
+        },
+        {
+          "feature": "wx_mid_precip_sum",
+          "importance": 1.3166608814628953
+        },
+        {
+          "feature": "soil_Organic_Matter_LOI",
+          "importance": 1.2717234301259766
+        },
+        {
+          "feature": "soil_E_Depth",
+          "importance": 1.2498423020015852
+        },
+        {
+          "feature": "g_pc_1",
+          "importance": 1.2381166311657794
+        },
+        {
+          "feature": "ec_pc_11",
+          "importance": 1.1529817027513374
+        },
+        {
+          "feature": "wx_tmin_min",
+          "importance": 1.0597461101549914
+        },
+        {
+          "feature": "wx_ws2m_mean",
+          "importance": 1.0327849504612772
+        }
+      ],
+      "fold": "fold_1",
+      "fit_sec": 43.67
+    },
+    {
+      "best_iteration": 1122,
+      "n_features": 191,
+      "top20_features": [
+        {
+          "feature": "wx_gdd_sum",
+          "importance": 7.14030577320368
+        },
+        {
+          "feature": "Latitude",
+          "importance": 7.1123046708861715
+        },
+        {
+          "feature": "wx_mid_tmin_mean",
+          "importance": 5.317523611588472
+        },
+        {
+          "feature": "wx_ws2m_mean",
+          "importance": 4.871518522159951
+        },
+        {
+          "feature": "soil_Mg_Sat",
+          "importance": 3.225142941938755
+        },
+        {
+          "feature": "ec_pc_27",
+          "importance": 3.1944862241925396
+        },
+        {
+          "feature": "wx_early_precip_sum",
+          "importance": 3.1858135859903474
+        },
+        {
+          "feature": "Longitude",
+          "importance": 2.515949527685248
+        },
+        {
+          "feature": "wx_dry_day_frac",
+          "importance": 2.134122898014446
+        },
+        {
+          "feature": "wx_rh2m_std",
+          "importance": 2.114170338920181
+        },
+        {
+          "feature": "wx_early_sw_dwn_mean",
+          "importance": 1.8715139943265817
+        },
+        {
+          "feature": "ec_pc_16",
+          "importance": 1.8566027645538778
+        },
+        {
+          "feature": "wx_early_tmax_mean",
+          "importance": 1.829640395762222
+        },
+        {
+          "feature": "Planting_DOY",
+          "importance": 1.7293893678557422
+        },
+        {
+          "feature": "g_pc_7",
+          "importance": 1.6337189011395923
+        },
+        {
+          "feature": "ec_pc_3",
+          "importance": 1.6143349550256518
+        },
+        {
+          "feature": "ec_pc_8",
+          "importance": 1.5703266228806279
+        },
+        {
+          "feature": "soil_Sodium_ppm_Na",
+          "importance": 1.3805811549936327
+        },
+        {
+          "feature": "ec_pc_21",
+          "importance": 1.1637250775328138
+        },
+        {
+          "feature": "g_pc_0",
+          "importance": 1.1418930911330767
+        }
+      ],
+      "fold": "fold_2",
+      "fit_sec": 33.53
+    },
+    {
+      "best_iteration": 50,
+      "n_features": 191,
+      "top20_features": [
+        {
+          "feature": "wx_gdd_sum",
+          "importance": 9.257707004282688
+        },
+        {
+          "feature": "soil_Organic_Matter_LOI",
+          "importance": 6.335373823874381
+        },
+        {
+          "feature": "wx_ws2m_mean",
+          "importance": 6.14956576124625
+        },
+        {
+          "feature": "ec_pc_3",
+          "importance": 5.509037692177233
+        },
+        {
+          "feature": "Latitude",
+          "importance": 5.272682185252196
+        },
+        {
+          "feature": "ec_pc_2",
+          "importance": 3.9322712333010834
+        },
+        {
+          "feature": "ec_pc_5",
+          "importance": 3.498909963408657
+        },
+        {
+          "feature": "wx_kdd30_sum",
+          "importance": 3.1437849358685876
+        },
+        {
+          "feature": "wx_vpd_max",
+          "importance": 3.0803707511633833
+        },
+        {
+          "feature": "Longitude",
+          "importance": 2.883506502126431
+        },
+        {
+          "feature": "wx_rh2m_std",
+          "importance": 2.7172867499345035
+        },
+        {
+          "feature": "wx_early_precip_sum",
+          "importance": 2.459775275344857
+        },
+        {
+          "feature": "ec_pc_15",
+          "importance": 2.426766269583195
+        },
+        {
+          "feature": "soil_Mehlich_P_III_ppm_P",
+          "importance": 2.1368987231318495
+        },
+        {
+          "feature": "wx_early_tmax_mean",
+          "importance": 2.1270259482476392
+        },
+        {
+          "feature": "wx_dry_day_frac",
+          "importance": 1.98071371038635
+        },
+        {
+          "feature": "wx_early_sw_dwn_mean",
+          "importance": 1.9333991792110745
+        },
+        {
+          "feature": "ec_pc_1",
+          "importance": 1.9023333290000397
+        },
+        {
+          "feature": "ec_pc_7",
+          "importance": 1.5037906887855819
+        },
+        {
+          "feature": "wx_mid_tmin_mean",
+          "importance": 1.4721798178097651
+        }
+      ],
+      "fold": "fold_3",
+      "fit_sec": 3.06
+    },
+    {
+      "best_iteration": 469,
+      "n_features": 189,
+      "top20_features": [
+        {
+          "feature": "wx_mid_tmin_mean",
+          "importance": 10.969507505020264
+        },
+        {
+          "feature": "wx_gdd_sum",
+          "importance": 6.573128934639762
+        },
+        {
+          "feature": "Longitude",
+          "importance": 4.687010700815235
+        },
+        {
+          "feature": "wx_vpd_max",
+          "importance": 3.140687889297959
+        },
+        {
+          "feature": "wx_ws2m_mean",
+          "importance": 3.0913175833031414
+        },
+        {
+          "feature": "soil_Organic_Matter_LOI",
+          "importance": 3.0867827951872613
+        },
+        {
+          "feature": "ec_pc_19",
+          "importance": 2.807778951259117
+        },
+        {
+          "feature": "soil_Sodium_ppm_Na",
+          "importance": 2.37180958617631
+        },
+        {
+          "feature": "wx_rh2m_std",
+          "importance": 2.271196084103926
+        },
+        {
+          "feature": "soil_E_Depth",
+          "importance": 2.2535014277260026
+        },
+        {
+          "feature": "ec_pc_12",
+          "importance": 2.2127596995447245
+        },
+        {
+          "feature": "soil_Magnesium_ppm_Mg",
+          "importance": 2.0289500785960968
+        },
+        {
+          "feature": "ec_pc_0",
+          "importance": 1.9621909232762498
+        },
+        {
+          "feature": "wx_mid_rh2m_mean",
+          "importance": 1.959366540414009
+        },
+        {
+          "feature": "ec_pc_5",
+          "importance": 1.7728533361928467
+        },
+        {
+          "feature": "g_pc_1",
+          "importance": 1.7315123975382658
+        },
+        {
+          "feature": "ec_pc_8",
+          "importance": 1.7213011890822254
+        },
+        {
+          "feature": "Latitude",
+          "importance": 1.5839033575361607
+        },
+        {
+          "feature": "g_pc_0",
+          "importance": 1.574075503181915
+        },
+        {
+          "feature": "ec_pc_27",
+          "importance": 1.562541147119346
+        }
+      ],
+      "fold": "fold_4",
+      "fit_sec": 15.28
+    }
+  ]
+}

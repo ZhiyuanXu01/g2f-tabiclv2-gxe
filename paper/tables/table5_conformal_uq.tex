@@ -1,0 +1,35 @@
+\begin{table}[!htbp]
+\centering
+\caption{Nominal 90\% prediction interval calibration across spatial LGO-5 (primary), temporal LOYO (primary), and prospective 2024 (descriptive). Empirical coverage (PICP, target $0.9000$), mean interval width (MPIW, Mg~ha$^{-1}$, $\downarrow$), Winkler score ($\downarrow$), and Prospective~2024 new-hybrid (CV00) coverage are shown.}
+\label{tab:conformal_uq}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}ll S[table-format=1.4] S[table-format=2.2] S[table-format=2.2] S[table-format=1.4] S[table-format=2.2] S[table-format=2.2] S[table-format=1.4] S[table-format=2.2] S[table-format=1.4]@{}}
+\toprule
+& & \multicolumn{3}{c}{\textbf{LGO-5 (Primary)}} & \multicolumn{3}{c}{\textbf{LOYO (Primary)}} & \multicolumn{3}{c}{\textbf{Prosp.\ 2024 (Desc.)}} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+\textbf{Model} & \textbf{Method} & {PICP} & {MPIW} & {Wink.} & {PICP} & {MPIW} & {Wink.} & {PICP} & {MPIW} & {CV00} \\
+\midrule
+E-GBLUP & Split CP & 0.8997 & 9.42 & 12.49 & 0.8981 & 9.32 & 11.91 & 0.8828 & 9.33 & 0.8773 \\
+LightGBM & Split CP & 0.8986 & 9.11 & 11.58 & 0.8974 & 9.10 & 11.69 & 0.9189 & 9.12 & 0.9147 \\
+Ortho-LGBM (S1-T) & Split CP & 0.8993 & 8.79 & 11.40 & 0.8977 & 8.91 & 11.42 & 0.8817 & 8.93 & 0.8752 \\
+\midrule
+TabICLv2-Raw@Full & Native Q & 0.9486 & 11.02 & 12.24 & 0.9510 & 11.12 & 12.06 & 0.9416 & 11.84 & 0.9381 \\
+TabICLv2-Raw@Full & Split CP & 0.9001 & 8.95 & 11.66 & 0.8987 & 8.86 & 11.17 & 0.8636 & 8.87 & 0.8573 \\
+TabICLv2-TS@Full & Native Q & 0.8727 & 8.04 & 11.29 & 0.8787 & 8.42 & 11.46 & 0.8973 & 10.13 & 0.8940 \\
+TabICLv2-TS@Full & Split CP & 0.8991 & 8.78 & 11.41 & 0.8970 & 8.94 & 11.48 & 0.8794 & 8.95 & 0.8714 \\
+TabICLv2-TS@Full & CQR & 0.8986 & 8.74 & 11.27 & 0.8969 & 8.97 & 11.50 & 0.9155 & 10.70 & 0.9115 \\
+TabICLv2-TS@Full & Mond.\ CQR & 0.8963 & 8.68 & 11.20 & 0.8935 & 8.94 & 11.62 & 0.9157 & 10.62 & 0.9112 \\
+TabICLv2-MM@Full & Native Q & 0.8771 & 8.11 & 11.21 & 0.8784 & 8.42 & 11.44 & 0.8914 & 9.70 & 0.8874 \\
+TabICLv2-MM@Full & CQR & 0.8986 & 8.69 & 11.23 & 0.8968 & 8.95 & 11.48 & 0.9103 & 10.24 & 0.9063 \\
+\midrule
+All 4 Baselines & Split CP & 0.8989 & 8.68 & 11.39 & 0.8983 & 8.52 & 11.09 & 0.8675 & 8.54 & 0.8616 \\
+TS@Full + All 4 & Split CP & 0.8993 & 8.60 & 11.29 & 0.8982 & 8.46 & 11.05 & 0.8621 & 8.48 & 0.8558 \\
+TS@Full + All 4 & Mond.\ CP & 0.8957 & 8.49 & 11.16 & 0.8945 & 8.46 & 11.17 & 0.8762 & 8.84 & 0.8712 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{minipage}{\textwidth}\scriptsize
+Conformal intervals are calibrated by fold leave-out on LGO-5 and LOYO, and exclusively on LOYO (2014--2023) for Prospective~2024. On LOYO, CV00 coverage for conformalized TS@Full~(CQR) and TS@Full+All~4~(Mondrian~CP) reaches $0.8979$ and $0.8923$, respectively.
+\end{minipage}
+\end{table}

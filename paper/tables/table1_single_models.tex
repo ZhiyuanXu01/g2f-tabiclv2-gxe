@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\centering
+\caption{Single-model and orthogonalized GBDT control performance across spatial LGO-5 (primary, 272 environments), temporal LOYO (primary, 272 environments), and prospective 2024 (descriptive, 22 environments). Mean within-environment Pearson $r_{\text{env}}$ ($\uparrow$) and global RMSE (Mg~ha$^{-1}$, $\downarrow$) are shown as 3-seed mean $\pm$ SD where multi-seeded. Regime-stratified CV0 and CV00 results appear in Supplementary Table~S2.}
+\label{tab:single_models}
+\scriptsize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}l r c S[table-format=1.4] c S[table-format=1.4] c S[table-format=1.4]@{}}
+\toprule
+& & \multicolumn{2}{c}{\textbf{LGO-5 (Primary)}} & \multicolumn{2}{c}{\textbf{LOYO (Primary)}} & \multicolumn{2}{c}{\textbf{Prosp.\ 2024 (Desc.)}} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+\textbf{Model} & \textbf{Feat.} & {$r_{\text{env}}$} & {RMSE} & {$r_{\text{env}}$} & {RMSE} & {$r_{\text{env}}$} & {RMSE} \\
+\midrule
+Residual MLP & 193$^*$ & 0.2221 & 2.8819 & 0.2023 & 2.8345 & 0.2606 & 2.9840 \\
+CatBoost & 191 & 0.3327 & 2.6940 & 0.2534 & \bfseries 2.6687 & 0.3150 & 2.8489 \\
+LightGBM & 191 & 0.3388 & 2.7512 & 0.3171 & 2.7608 & 0.3625 & \bfseries 2.6078 \\
+E-GBLUP & 379$^{\dagger}$ & 0.3728 & 2.9471 & 0.3104 & 2.8457 & 0.1767 & 2.9649 \\
+\midrule
+TabICLv2-Raw (Full)$^{\ddagger}$ & 191 & 0.3093 & 2.7379 & 0.2529 & 2.6939 & $0.2693{\pm}0.0040$ & 2.9623 \\
+TabICLv2-TS (Full) & 191 & $0.4104{\pm}0.0009$ & 2.6490 & $0.3497{\pm}0.0011$ & 2.7114 & $0.2632{\pm}0.0158$ & 2.9021 \\
+TabICLv2-MM (Full) & 215 & $0.4050{\pm}0.0018$ & 2.6507 & $0.3485{\pm}0.0036$ & 2.7133 & $0.3263{\pm}0.0078$ & 2.8740 \\
+\midrule
+Ortho-LGBM (Ridge S1) & 191 & \textbf{0.4180} & 2.8863 & \textbf{0.3639} & 2.8036 & 0.3599 & 3.0722 \\
+Ortho-LGBM (S1-T) & 191 & \textbf{0.4180} & \bfseries 2.6421 & \textbf{0.3639} & 2.7011 & 0.3599 & 2.8665 \\
+Ortho-MM-LGBM (S1-T) & 215 & 0.4063 & 2.6460 & 0.3630 & 2.7006 & \textbf{0.3666} & 2.8698 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{minipage}{\textwidth}\scriptsize
+$^*$Residual MLP uses 128 genomic PCs, 32 EC PCs, 32 base environmental covariates, and a genotype-availability flag (193 dimensions). $^{\dagger}$E-GBLUP fits 59 environmental descriptors in Stage~1 and 64 genomic PCs plus 256 ($16\times 16$) genomic-by-environment outer-product terms in Stage~2. $^{\ddagger}$TabICLv2-Raw (Full) was run on a single seed (seed~42) on LGO-5 and LOYO (full training fold without context subsampling) and across 3 seeds on Prospective~2024.
+\end{minipage}
+\end{table}

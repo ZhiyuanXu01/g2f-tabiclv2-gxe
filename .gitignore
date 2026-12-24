@@ -1,0 +1,38 @@
+# Python & virtual environments
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local caches & temporary offload directories
+.cache/
+.config/
+.fold_cache/
+.hf_cache/
+.miopen_cache/
+.pip_cache/
+.tabicl_rocm_offload/
+.tmp/
+colab_bundle.zip
+
+# Raw & processed datasets (download directly from CyVerse DOI: 10.25739/78mn-4394)
+data/raw/
+data/processed/
+
+# Large prediction parquet artifacts (keep summary CSV/JSON files)
+results/**/*.parquet
+results/**/*.log
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+paper/*.spl
+paper/*.synctex.gz
+paper/*.toc
+paper/_compile_*.log
+paper/_preview/

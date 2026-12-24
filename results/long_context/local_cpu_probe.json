@@ -1,0 +1,57 @@
+{
+  "cpu_count": 12,
+  "sys_total_ram_gb": 31.87,
+  "sys_avail_ram_gb_start": 4.62,
+  "prior_measured_1est_9486te": [
+    {
+      "n_ctx": 1000,
+      "fit_sec": 0.63,
+      "pred_sec": 47.71,
+      "total_sec_1est": 48.34,
+      "rss_gb": 0.38
+    },
+    {
+      "n_ctx": 3000,
+      "fit_sec": 0.62,
+      "pred_sec": 46.87,
+      "total_sec_1est": 47.49,
+      "rss_gb": 0.57
+    },
+    {
+      "n_ctx": 10000,
+      "fit_sec": 0.52,
+      "pred_sec": 108.93,
+      "total_sec_1est": 109.45,
+      "rss_gb": 0.4
+    }
+  ],
+  "tabicl_probes": [
+    {
+      "n_ctx": 25000,
+      "n_estimators": 1,
+      "n_test": 9486,
+      "status": "ok",
+      "fit_sec": 0.75,
+      "pred_sec": 545.9,
+      "total_sec_1est": 546.64,
+      "est_8est_fold_min": 72.89,
+      "rss_gb": 0.31,
+      "sys_avail_before_gb": 4.63,
+      "finite": true
+    }
+  ],
+  "multimodal_encoder_probe": {
+    "encoder_cpu_sec": 405.79,
+    "best_epoch": 13,
+    "ival_within_env_r": 0.332,
+    "device": "cpu",
+    "z_tr_shape": [
+      107941,
+      192
+    ],
+    "z_te_shape": [
+      9486,
+      192
+    ]
+  }
+}

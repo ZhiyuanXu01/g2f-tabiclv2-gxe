@@ -1,0 +1,14 @@
+{
+  "device": "cuda",
+  "encoder_device": "cuda:AMD Radeon RX 7800 XT",
+  "best_encoder_epoch": 20,
+  "ival_within_env_r": 0.3308,
+  "use_amp": true,
+  "n_features": 215,
+  "stage1_envs": 245,
+  "context_rows": 3000,
+  "total_train_rows": 100526,
+  "n_estimators": 8,
+  "fold": "year_2016",
+  "fit_sec": 166.83
+}

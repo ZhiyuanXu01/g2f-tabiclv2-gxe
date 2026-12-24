@@ -1,0 +1,11 @@
+{
+  "device": "cpu",
+  "use_amp": false,
+  "n_features": 191,
+  "stage1_envs": 219,
+  "context_rows": 10000,
+  "total_train_rows": 86323,
+  "n_estimators": 8,
+  "fold": "fold_1",
+  "fit_sec": 2077.88
+}

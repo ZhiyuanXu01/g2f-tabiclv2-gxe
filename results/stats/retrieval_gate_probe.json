@@ -1,0 +1,90 @@
+[
+  {
+    "sampling_mode": "nested_stratified",
+    "k": 1000,
+    "prosp2024_mean_env_r": 0.2288,
+    "prosp2024_cv00_r": 0.0904,
+    "prosp2024_sec": 73.19,
+    "loyo_y2023_mean_env_r": 0.2861,
+    "loyo_y2023_cv00_r": NaN,
+    "loyo_y2023_sec": 80.68,
+    "projected_full_16folds_hours_1model": 0.36
+  },
+  {
+    "sampling_mode": "nested_stratified",
+    "k": 3000,
+    "prosp2024_mean_env_r": 0.3415,
+    "prosp2024_cv00_r": 0.225,
+    "prosp2024_sec": 75.75,
+    "loyo_y2023_mean_env_r": 0.3601,
+    "loyo_y2023_cv00_r": NaN,
+    "loyo_y2023_sec": 83.05,
+    "projected_full_16folds_hours_1model": 0.37
+  },
+  {
+    "sampling_mode": "nested_stratified",
+    "k": 10000,
+    "prosp2024_mean_env_r": 0.3224,
+    "prosp2024_cv00_r": 0.2102,
+    "prosp2024_sec": 113.9,
+    "loyo_y2023_mean_env_r": 0.4032,
+    "loyo_y2023_cv00_r": NaN,
+    "loyo_y2023_sec": 154.79,
+    "projected_full_16folds_hours_1model": 0.68
+  },
+  {
+    "sampling_mode": "nested_stratified",
+    "k": 25000,
+    "prosp2024_mean_env_r": 0.3257,
+    "prosp2024_cv00_r": 0.2115,
+    "prosp2024_sec": 241.05,
+    "loyo_y2023_mean_env_r": 0.4347,
+    "loyo_y2023_cv00_r": NaN,
+    "loyo_y2023_sec": 267.59,
+    "projected_full_16folds_hours_1model": 1.18
+  },
+  {
+    "sampling_mode": "climate_retrieval",
+    "k": 1000,
+    "prosp2024_mean_env_r": 0.2142,
+    "prosp2024_cv00_r": 0.1249,
+    "prosp2024_sec": 33.61,
+    "loyo_y2023_mean_env_r": 0.3018,
+    "loyo_y2023_cv00_r": NaN,
+    "loyo_y2023_sec": 35.11,
+    "projected_full_16folds_hours_1model": 0.16
+  },
+  {
+    "sampling_mode": "climate_retrieval",
+    "k": 3000,
+    "prosp2024_mean_env_r": 0.2837,
+    "prosp2024_cv00_r": 0.1785,
+    "prosp2024_sec": 46.73,
+    "loyo_y2023_mean_env_r": 0.3253,
+    "loyo_y2023_cv00_r": NaN,
+    "loyo_y2023_sec": 48.62,
+    "projected_full_16folds_hours_1model": 0.22
+  },
+  {
+    "sampling_mode": "climate_retrieval",
+    "k": 10000,
+    "prosp2024_mean_env_r": 0.2889,
+    "prosp2024_cv00_r": 0.193,
+    "prosp2024_sec": 399.41,
+    "loyo_y2023_mean_env_r": 0.4058,
+    "loyo_y2023_cv00_r": NaN,
+    "loyo_y2023_sec": 438.81,
+    "projected_full_16folds_hours_1model": 1.94
+  },
+  {
+    "sampling_mode": "climate_retrieval",
+    "k": 25000,
+    "prosp2024_mean_env_r": 0.2924,
+    "prosp2024_cv00_r": 0.1936,
+    "prosp2024_sec": 1180.86,
+    "loyo_y2023_mean_env_r": 0.4281,
+    "loyo_y2023_cv00_r": NaN,
+    "loyo_y2023_sec": 1086.03,
+    "projected_full_16folds_hours_1model": 4.85
+  }
+]

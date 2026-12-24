@@ -1,0 +1,65 @@
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\emergencystretch=1.5em
+\setlength{\parskip}{0.45em}
+\setlength{\parindent}{0pt}
+\usepackage[colorlinks=true,urlcolor=blue!60!black]{hyperref}
+
+\pagestyle{empty}
+
+\begin{document}
+
+\noindent\textbf{Zhiyuan Xu}\\
+Independent Researcher\\
+Email: \texttt{zhiyuan.xu01@outlook.com}
+
+\vspace{1em}
+\noindent\today
+
+\vspace{1em}
+\noindent\textbf{Editor-in-Chief}\\
+\textit{Computers and Electronics in Agriculture}\\
+Elsevier
+
+\vspace{1em}
+\noindent\textbf{Re: Manuscript submission --- ``What do tabular foundation models add to multi-environment maize yield prediction? Decomposition, context scaling, and complementarity''}
+
+\vspace{0.8em}
+Dear Editor-in-Chief,
+
+I respectfully submit my original research manuscript, \textit{``What do tabular foundation models add to multi-environment maize yield prediction? Decomposition, context scaling, and complementarity,''} for consideration as a Research Article in \textit{Computers and Electronics in Agriculture}.
+
+Long-context tabular foundation models (TabFMs), such as TabICLv2, perform training-free in-context learning on datasets exceeding $100{,}000$ rows, prompting growing interest in their applicability to agricultural prediction pipelines. However, multi-environment plant breeding trials differ structurally from generic machine learning benchmarks because macro-environmental yield differences dominate genetic and genotype-by-environment ($\text{G}\times\text{E}$) signal ($64.98\%$ between-environment phenotypic variance under unbalanced REML in the 2014--2023 Genomes to Fields maize network).
+
+Rather than presenting an advocacy benchmark, this study rigorously isolates what a long-context tabular foundation model genuinely adds---and where classical agronomic modeling remains competitive---across spatial leave-location-group-out (LGO-5), temporal leave-one-year-out (LOYO), and prospective 2024 evaluations ($107{,}941$ historical and $9{,}486$ prospective records across $294$ environments):
+\begin{enumerate}
+    \item \textbf{Disentangling agronomic decomposition from foundation-model capacity:} Two-stage macro--micro yield decomposition lifts TabICLv2 within-environment ranking by $+0.1012$ (LGO-5) and $+0.0968$ (LOYO), yet an identically decomposed LightGBM control (Ortho-LGBM) slightly outperforms standalone TabICLv2 on within-environment correlation alone ($0.4180$ vs.\ $0.4104$ on LGO-5; $0.3639$ vs.\ $0.3497$ on LOYO). Evaluating Stage~1 separately reveals that Stage-1 TabICLv2 leads spatial macro-environment prediction ($r_{\text{macro}}=0.5106$), whereas CatBoost and LightGBM lead temporal macro-environment accuracy on LOYO and Prospective~2024.
+    \item \textbf{Single-GPU full-cohort scaling and negative retrieval ablation:} Across three seeds on a single $16$\,GB consumer GPU (AMD Radeon RX~7800~XT), TabICLv2 scales monotonically to $107{,}941$ context rows via hardware-adaptive tensor offloading ($7.99$\,GB peak VRAM), whereas same-architecture climate-cluster retrieval degrades accuracy while increasing runtime $4.1\times$.
+    \item \textbf{Cross-paradigm complementarity, breeding selection trade-offs, and conformal UQ:} Combining TabICLv2 with Ortho-LGBM delivers statistically significant whole-cohort ranking gains ($+0.0091$ LGO-5, $+0.0069$ LOYO; $p_{\text{loc,Holm}} \le 0.0042$) that hold identically under zero-fitting equal weights, while top-decile selection lift above Ortho-LGBM is modest ($+0.44$ percentage points on LGO-5, neutral on LOYO). Distribution-free conformal calibration corrects bidirectional miscalibration of native TabICLv2 quantiles and yields the sharpest calibrated $90\%$ intervals when paired with cross-paradigm ensembles.
+\end{enumerate}
+
+I confirm that this manuscript is original, has not been published previously, and is not under consideration for publication elsewhere. As sole author, I approve the manuscript and declare no competing financial or personal conflicts of interest. All underlying Genomes to Fields data are publicly archived on CyVerse Data Commons (\url{https://doi.org/10.25739/78mn-4394}), and the full reproducible codebase and environment specifications will be archived publicly on GitHub and Zenodo prior to publication.
+
+In accordance with journal guidelines, I respectfully suggest the following four independent experts as potential reviewers, none of whom have conflicts of interest with the author:
+\begin{itemize}
+    \item \textbf{Prof.\ Diego Jarqu\'{i}n}, Agronomy Department, University of Florida, Gainesville, FL, USA. \textit{Expertise:} Reaction-norm $\text{G}\times\text{E}$ genomic prediction and multi-environment trial modeling.
+    \item \textbf{Dr.\ Jacob D.\ Washburn}, USDA-ARS Plant Genetics Research Unit / Division of Plant Science and Technology, University of Missouri, Columbia, MO, USA. \textit{Expertise:} Genomes to Fields maize initiative, deep learning, and multimodal crop yield prediction.
+    \item \textbf{Dr.\ Germano Costa-Neto}, Section of Plant Breeding and Genetics, Cornell University, Ithaca, NY, USA. \textit{Expertise:} Enviromics, environmental covariates, and multi-environment genomic selection.
+    \item \textbf{Dr.\ Daniel R.\ Kick}, USDA-ARS Plant Genetics Research Unit, Columbia, MO, USA. \textit{Expertise:} Multimodal machine learning and deep learning for $\text{G}\times\text{E}$ yield prediction in G2F maize.
+\end{itemize}
+
+Thank you for your time and consideration of my work. I look forward to your editorial response.
+
+\vspace{1em}
+Sincerely,
+
+\vspace{1.2em}
+\noindent\textbf{Zhiyuan Xu}\\
+Independent Researcher\\
+\texttt{zhiyuan.xu01@outlook.com}
+
+\end{document}

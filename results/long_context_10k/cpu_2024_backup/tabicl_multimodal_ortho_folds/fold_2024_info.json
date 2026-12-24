@@ -1,0 +1,14 @@
+{
+  "device": "cpu",
+  "encoder_device": "cpu",
+  "best_encoder_epoch": 13,
+  "ival_within_env_r": 0.332,
+  "use_amp": false,
+  "n_features": 215,
+  "stage1_envs": 272,
+  "context_rows": 10000,
+  "total_train_rows": 107941,
+  "n_estimators": 8,
+  "fold": "2024",
+  "fit_sec": 1422.52
+}

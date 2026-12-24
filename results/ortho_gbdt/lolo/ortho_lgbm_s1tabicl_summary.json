@@ -1,0 +1,91 @@
+{
+  "mean_env_r": 0.4179870702771204,
+  "std_env_r": 0.19093619452701258,
+  "median_env_r": 0.43234630964617515,
+  "mean_env_spearman": 0.3904188496120623,
+  "mean_env_rmse": 2.4069268778217427,
+  "std_env_rmse": 1.1381741922490691,
+  "mean_ndcg_at_10": 0.7329332088377616,
+  "mean_top10_hit_rate": 0.2658593210076838,
+  "n_envs_eval": 272,
+  "n_const_envs": 0,
+  "global_r": 0.4692588919929924,
+  "global_rmse": 2.6421368789337776,
+  "global_mae": 2.0545419071786433,
+  "global_r2": 0.21322990426616795,
+  "n_rows": 107941,
+  "n_envs": 272,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.09868951815429476,
+      "std_env_r": 0.23893453165210995,
+      "median_env_r": 0.11628067456292589,
+      "mean_env_spearman": 0.10235444798568269,
+      "mean_env_rmse": 1.9458898349840763,
+      "std_env_rmse": 0.8256454626636379,
+      "mean_ndcg_at_10": 0.7763590759233381,
+      "mean_top10_hit_rate": 0.17884615384615385,
+      "n_envs_eval": 13,
+      "n_const_envs": 0,
+      "global_r": 0.15520520480778374,
+      "global_rmse": 1.9866617251328376,
+      "global_mae": 1.5542153560414034,
+      "global_r2": -0.13801008905926992,
+      "n_rows": 425,
+      "n_envs": 28
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.42078156001010797,
+      "std_env_r": 0.19123429340015521,
+      "median_env_r": 0.4357789914233675,
+      "mean_env_spearman": 0.39370306904940905,
+      "mean_env_rmse": 2.410649647227501,
+      "std_env_rmse": 1.1419325555817512,
+      "mean_ndcg_at_10": 0.7334219686412612,
+      "mean_top10_hit_rate": 0.2683799116458487,
+      "n_envs_eval": 272,
+      "n_const_envs": 0,
+      "global_r": 0.46976326243469946,
+      "global_rmse": 2.644405534839259,
+      "global_mae": 2.0565196480193864,
+      "global_r2": 0.2137661153893584,
+      "n_rows": 107516,
+      "n_envs": 272
+    }
+  },
+  "benchmark": "lolo",
+  "model": "ortho_lgbm_s1tabicl",
+  "fit_time_sec": 108.65,
+  "fold_details": [
+    {
+      "fold": "fold_0",
+      "best_iteration": 656,
+      "n_features": 191,
+      "fit_sec": 17.72
+    },
+    {
+      "fold": "fold_1",
+      "best_iteration": 776,
+      "n_features": 191,
+      "fit_sec": 19.88
+    },
+    {
+      "fold": "fold_2",
+      "best_iteration": 624,
+      "n_features": 191,
+      "fit_sec": 23.75
+    },
+    {
+      "fold": "fold_3",
+      "best_iteration": 794,
+      "n_features": 191,
+      "fit_sec": 22.48
+    },
+    {
+      "fold": "fold_4",
+      "best_iteration": 1022,
+      "n_features": 189,
+      "fit_sec": 24.82
+    }
+  ]
+}

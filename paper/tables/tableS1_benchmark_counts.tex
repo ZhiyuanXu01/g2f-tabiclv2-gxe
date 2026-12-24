@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\centering
+\caption{Exact sample sizes, unique environments (total and $\ge 5$ rows for within-environment correlation), locations, and hybrids by CV regime, together with 2014--2023 training cohort phenotypic yield variance components.}
+\label{tab:S1_counts}
+\scriptsize
+\setlength{\tabcolsep}{4.0pt}
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+\textbf{Benchmark} & \textbf{CV Regime} & \textbf{Rows} & \textbf{Envs (Tot./$\ge 5$)} & \textbf{Locs} & \textbf{Hybrids} \\
+\midrule
+LGO-5 (2014--2023) & Overall & 107,941 & 272 / 272 & 45 & 5,027 \\
+LGO-5 (2014--2023) & CV0 (Seen Hybrid, New Env) & 107,516 & 272 / 272 & 45 & 4,870 \\
+LGO-5 (2014--2023) & CV00 (New Hybrid, New Env) & 425 & 28 / 13 & 21 & 157 \\
+\midrule
+LOYO (2014--2023) & Overall & 107,941 & 272 / 272 & 45 & 5,027 \\
+LOYO (2014--2023) & CV0 (Seen Hybrid, New Env) & 92,948 & 272 / 272 & 45 & 3,339 \\
+LOYO (2014--2023) & CV00 (New Hybrid, New Env) & 14,993 & 213 / 156 & 44 & 1,688 \\
+\midrule
+Prospective 2024 & Overall & 9,486 & 22 / 22 & 22 & 1,063 \\
+Prospective 2024 & CV0 (Seen Hybrid, New Env) & 1,172 & 22 / 22 & 22 & 104 \\
+Prospective 2024 & CV00 (New Hybrid, New Env) & 8,314 & 22 / 22 & 22 & 959 \\
+\midrule
+\multicolumn{6}{@{}l}{\textbf{Training Phenotypic Yield Variance ($N=107{,}941$; 2014--2023: $9.61\pm 2.98$; 2024: $10.82\pm 2.98$\,Mg~ha$^{-1}$)}} \\
+\midrule
+REML One-Way (272 Envs) & \multicolumn{2}{l}{$\hat{\sigma}^2_E = 6.0321$, $\hat{\sigma}^2_{\text{within}} = 3.2504$} & \multicolumn{3}{r}{REML ICC $= 0.6498$ (ANOVA $= 0.6348$)} \\
+Sequential OLS $R^2$ & \multicolumn{2}{l}{$R^2_E = 0.6346$, $\Delta R^2_{G|E} = 0.0854$} & \multicolumn{3}{r}{$R^2_{E+G} = 0.7200$, G$\times$E+Err $= 0.2800$} \\
+\bottomrule
+\end{tabular}
+\end{table}

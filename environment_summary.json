@@ -1,0 +1,18 @@
+{
+  "os": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD Ryzen 5 5500",
+  "ram_gb": 32,
+  "gpu": "AMD Radeon RX 7800 XT",
+  "vram_gb": 15.98,
+  "python": "3.11.3",
+  "torch": "2.12.0a0+rocm7.13.0a20260313",
+  "hip": "7.2.0",
+  "tabicl": "2.2.1",
+  "lightgbm": "4.7.0",
+  "catboost": "1.2.10",
+  "scikit_learn": "1.9.1",
+  "scipy": "1.17.1",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "matplotlib": "3.11.2"
+}

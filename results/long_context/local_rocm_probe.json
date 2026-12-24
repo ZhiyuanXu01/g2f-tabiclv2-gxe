@@ -1,0 +1,62 @@
+{
+  "torch_version": "2.12.0a0+rocm7.13.0a20260313",
+  "device": "AMD Radeon RX 7800 XT",
+  "total_vram_gb": 15.98,
+  "tabicl_probes": [
+    {
+      "n_ctx": 3000,
+      "use_amp": true,
+      "status": "ok",
+      "fit_sec": 4.72,
+      "predict_sec": 4.15,
+      "total_sec_1est": 8.87,
+      "est_8est_fold_sec": 70.98,
+      "peak_vram_gb": 7.307,
+      "finite": true,
+      "mean_env_r_1est": 0.2094
+    },
+    {
+      "n_ctx": 10000,
+      "use_amp": true,
+      "status": "ok",
+      "fit_sec": 0.81,
+      "predict_sec": 2.82,
+      "total_sec_1est": 3.63,
+      "est_8est_fold_sec": 29.07,
+      "peak_vram_gb": 9.644,
+      "finite": true,
+      "mean_env_r_1est": 0.2728
+    },
+    {
+      "n_ctx": 50000,
+      "use_amp": true,
+      "status": "ok",
+      "fit_sec": 1.0,
+      "predict_sec": 18.68,
+      "total_sec_1est": 19.68,
+      "est_8est_fold_sec": 157.44,
+      "peak_vram_gb": 13.531,
+      "finite": true,
+      "mean_env_r_1est": 0.3115
+    },
+    {
+      "n_ctx": 107941,
+      "use_amp": true,
+      "status": "ok",
+      "fit_sec": 1.68,
+      "predict_sec": 36.9,
+      "total_sec_1est": 38.58,
+      "est_8est_fold_sec": 308.67,
+      "peak_vram_gb": 8.112,
+      "finite": true,
+      "mean_env_r_1est": 0.3066
+    }
+  ],
+  "multimodal_encoder_2ep": {
+    "status": "ok",
+    "epochs": 2,
+    "sec": 60.94,
+    "last_loss": 6.0602,
+    "finite": true
+  }
+}

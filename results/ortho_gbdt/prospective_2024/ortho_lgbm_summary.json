@@ -1,0 +1,69 @@
+{
+  "mean_env_r": 0.3598764271773179,
+  "std_env_r": 0.09111250687618003,
+  "median_env_r": 0.3847675016090897,
+  "mean_env_spearman": 0.27366118526065697,
+  "mean_env_rmse": 2.914432662281031,
+  "std_env_rmse": 1.212650026997499,
+  "mean_ndcg_at_10": 0.6948282993894045,
+  "mean_top10_hit_rate": 0.17571031243119906,
+  "n_envs_eval": 22,
+  "n_const_envs": 0,
+  "global_r": 0.44453081683085083,
+  "global_rmse": 3.072177132019301,
+  "global_mae": 2.509486328124774,
+  "global_r2": -0.06632878784230489,
+  "n_rows": 9486,
+  "n_envs": 22,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.22949047037324363,
+      "std_env_r": 0.12834326260039433,
+      "median_env_r": 0.21883623372217348,
+      "mean_env_spearman": 0.21824193647675658,
+      "mean_env_rmse": 2.9500279809351726,
+      "std_env_rmse": 1.2420967411062902,
+      "mean_ndcg_at_10": 0.7047572123381335,
+      "mean_top10_hit_rate": 0.18173800263240134,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.4317866138708578,
+      "global_rmse": 3.1145897098350854,
+      "global_mae": 2.5414596019648346,
+      "global_r2": -0.09570823827933306,
+      "n_rows": 8314,
+      "n_envs": 22
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.6194091847087121,
+      "std_env_r": 0.16549752027146833,
+      "median_env_r": 0.6614751597533246,
+      "mean_env_spearman": 0.5149784329764078,
+      "mean_env_rmse": 2.6368677667092495,
+      "std_env_rmse": 1.0407531267296368,
+      "mean_ndcg_at_10": 0.8350598955360183,
+      "mean_top10_hit_rate": 0.21904761904761905,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.5350150386658822,
+      "global_rmse": 2.752611040502725,
+      "global_mae": 2.2826725067030447,
+      "global_r2": 0.10872463010583011,
+      "n_rows": 1172,
+      "n_envs": 22
+    }
+  },
+  "benchmark": "prospective_2024",
+  "model": "ortho_lgbm",
+  "fit_time_sec": 30.8,
+  "fold_details": [
+    {
+      "fold": "2024",
+      "best_alpha_e": 10000.0,
+      "ival_env_rmse": 2.4812,
+      "best_iteration": 1067,
+      "n_features": 191,
+      "fit_sec": 30.8
+    }
+  ]
+}

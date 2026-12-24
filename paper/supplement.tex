@@ -1,0 +1,112 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{etoolbox}
+\usepackage{siunitx}[=v2]
+\robustify\bfseries
+\sisetup{
+  detect-weight = true,
+  detect-inline-weight = math,
+  mode = text,
+  retain-explicit-plus = true
+}
+\usepackage{graphicx}
+\usepackage{placeins}
+\usepackage{xcolor}
+\usepackage[margin=0.9in]{geometry}
+\emergencystretch=1.5em
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\renewcommand{\thesection}{S\arabic{section}}
+
+\title{\textbf{Supplementary Material}\\What do tabular foundation models add to multi-environment maize yield prediction? Decomposition, context scaling, and complementarity}
+\author{Zhiyuan Xu \\ \small Independent Researcher \quad (\texttt{zhiyuan.xu01@outlook.com})}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Pre-Specified Statistical Protocol, Sample Counts, and Variance Audit}
+
+Prior to executing additional multi-seed runs (seeds $1042$ and $2042$), all primary inferential endpoints, hypothesis families ($F_1$--$F_6$), multiple-testing adjustments, and context-selection criteria were locked (note: initial seed-$42$ exploratory results were inspected during protocol formulation). Specifically:
+\begin{itemize}
+    \item \textbf{Inferential vs.\ Descriptive Scope:} Spatial 5-fold leave-location-group-out cross-validation (LGO-5; $272$ environments across $45$ locations partitioned into $5$ disjoint location groups) and temporal 10-fold leave-one-year-out cross-validation (LOYO; $272$ environments across $45$ locations) serve as the primary inferential benchmarks. Prospective~2024 ($22$ environments, $22$ locations) and LGO-5 $\text{CV00}$ ($425$ rows, $13$ valid environments with $n\ge 5$) are strictly descriptive.
+    \item \textbf{Cluster-Robust Statistical Testing:} To account for repeated yearly observations at the same geographic trial site, primary main-text inference relies exclusively on $5{,}000$-resample location-clustered block-bootstrap $95\%$ confidence intervals and location-aggregated two-sided Holm--Bonferroni Wilcoxon signed-rank tests ($p_{\text{loc,Holm}}$) over the $45$ independent locations. Environment-level Holm-adjusted Wilcoxon values ($p_{\text{env,Holm}}$, $n=272$) are reported alongside location-level tests in Supplementary Table~S6.
+    \item \textbf{Context Selection and Post-Hoc Equivalence Sensitivity:} Joint primary context selection ($K^*_{\text{joint}} = \max(K^*_{\text{LGO-5}}, K^*_{\text{LOYO}})$) identifies the smallest budget $K$ retaining $\ge 90\%$ of Full gain with no statistically significant difference from Full. As a post-hoc sensitivity check, we additionally evaluate practical equivalence requiring the 45-location $95\%$ bootstrap CI lower bound for $\Delta r(K - \text{Full})$ to exceed $\delta = -0.01$: standalone TabICLv2-TS meets this bound at $50\text{K}$ on LOYO ($[-0.0078, -0.0007]$) and narrowly misses on LGO-5 ($[-0.0119, -0.0042]$), whereas the fused TS + LightGBM + E-GBLUP ensemble passes at $50\text{K}$ on both LGO-5 ($[-0.0089, -0.0041]$) and LOYO ($[-0.0032, +0.0001]$).
+\end{itemize}
+
+\input{tables/tableS1_benchmark_counts}
+\FloatBarrier
+
+\section{Regime-Stratified Accuracy and Breeding Selection Contrasts}
+
+\input{tables/tableS2_cv_regimes_and_selection}
+\FloatBarrier
+
+\section{Complete Model Hyperparameters and Training Schedules}
+
+\input{tables/tableS3_hyperparameters}
+\FloatBarrier
+\newpage
+
+\section{Methodological Exclusion Note (Supplementary Note S1)}
+
+Preliminary development prototypes from early exploration---specifically an experimental $3\text{K}$ climate-cluster retriever combining $48$ genomic PCs, $24$ EC PCs, no daily-weather 1D-CNN, and Stage-1 LightGBM environment means, together with fixed-weight hybrid blends and single-year TabPFN probes---confounded context selection with differing feature dimensions, architectures, and Stage-1 estimators. To preserve strict experimental parity, those exploratory variants are excluded from all main tables and replaced by: (i) the unified $191$/$215$-feature TabICLv2 and Ortho-LGBM suite across all three benchmarks; and (ii) the controlled same-architecture climate-retrieval ablation below.
+
+\section{Controlled Same-Architecture Climate-Retrieval Ablation}
+
+\input{tables/tableS4_retrieval_ablation}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/figS1_retrieval_ablation.pdf}
+\caption{Controlled same-architecture ablation on TabICLv2-TS (seed~42) comparing nested stratified sampling against $6$-cluster climate retrieval using strictly environmental covariates (zero yield or genotype leakage). Climate retrieval degrades accuracy across $1\text{K}$--$25\text{K}$ on Prospective~2024 while incurring a $4.1\times$ runtime penalty at $25\text{K}$.}
+\label{fig:S1_retrieval}
+\end{figure}
+\FloatBarrier
+\newpage
+
+\section{Matched-Member (\texorpdfstring{$M=3$}{M=3}) Multi-Scale vs.\ Multi-Seed Control}
+
+\input{tables/tableS5_multiscale_control}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/figS2_multiscale_control.pdf}
+\caption{Matched-member ($M=3$) control on LGO-5 and LOYO comparing same-tier $3$-seed ensembles ($25\text{K}\times 3$, $50\text{K}\times 3$, $\text{Full}\times 3$) against $3$-tier multi-scale ensembles ($10\text{K}+25\text{K}+50\text{K}$, $25\text{K}+50\text{K}+\text{Full}$). Same-tier $3$-seed ensembles match or significantly surpass multi-scale ensembles, demonstrating that apparent multi-scale gains arise predominantly from ensemble variance reduction rather than cross-scale synergy.}
+\label{fig:S2_multiscale}
+\end{figure}
+\FloatBarrier
+\newpage
+
+\section{Complete Symmetric Full-Factorial Fusion Grid and Stacking Diagnostics}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.78\textheight,keepaspectratio]{figures/figS3_full_fusion_heatmap.pdf}
+\caption{Complete $13\times 9$ symmetric cross-paradigm fusion grid under cross-fitted orthogonal simplex stacking across (a) LGO-5, (b) LOYO, and (c) Prospective~2024 (3-seed means). Bold values denote ensembles within $0.0015$ of the benchmark maximum.}
+\label{fig:S3_full_fusion}
+\end{figure}
+\FloatBarrier
+\newpage
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/figS4_equal_vs_crossfitted.pdf}
+\caption{Equal-weight averaging versus cross-fitted orthogonal simplex stacking across all $99$ multi-model ($n\ge 2$) combinations in the unified fusion grid (3-seed means). Cross-fitted stacking improves performance on $76.8\%$ of combinations in LGO-5 and $70.7\%$ in LOYO.}
+\label{fig:S4_equal_vs_stacked}
+\end{figure}
+
+\FloatBarrier
+\newpage
+
+\section{Complete Pre-Specified Hypothesis Test Suite (\texorpdfstring{$F_1$--$F_6$}{F1-F6})}
+
+\input{tables/tableS6_stat_tests}
+
+\end{document}

@@ -1,0 +1,78 @@
+seed: 42
+
+paths:
+  processed_dir: "data/processed"
+  splits_dir: "data/processed/splits"
+  baselines_dir: "results/baselines"
+  results_dir: "results/tabfm"
+  conformal_dir: "results/conformal"
+  hf_cache: ".hf_cache"
+
+features:
+  n_g_pcs: 48
+  n_ec_pcs: 24
+  n_env_pcs: 32
+  inner_val_frac: 0.15
+
+retrieval:
+  n_mega_envs: 4
+  top_k_train_envs: 30
+  global_anchor_frac: 0.25
+  env_sim_weight: 0.65
+  geno_sim_weight: 0.35
+
+tabicl_global:
+  max_context: 3000
+  n_estimators: 2
+  kv_cache: true
+  use_amp: false
+
+tabicl_context:
+  max_context: 3000
+  n_estimators: 2
+  kv_cache: true
+  use_amp: false
+
+tabpfn_context:
+  max_context: 1200
+  n_estimators: 2
+  fit_mode: "fit_with_cache"
+
+neural_tabicl:
+  g_hidden: 128
+  e_hidden: 128
+  embed_dim: 64
+  dropout: 0.35
+  env_noise_std: 0.05
+  lr: 5.0e-4
+  weight_decay: 1.0e-2
+  batch_size: 1024
+  max_epochs: 35
+  patience: 6
+  neural_pca_dims: 24
+  g_pc_dims: 32
+  e_pc_dims: 24
+  max_context: 3000
+  n_estimators: 2
+  kv_cache: true
+  use_amp: false
+
+ortho_neural_tabicl:
+  g_hidden: 128
+  e_hidden: 128
+  embed_dim: 64
+  dropout: 0.35
+  env_noise_std: 0.05
+  lr: 5.0e-4
+  weight_decay: 1.0e-2
+  batch_size: 1024
+  max_epochs: 25
+  patience: 6
+  neural_pca_dims: 24
+  g_pc_dims: 32
+  e_pc_dims: 24
+  max_context: 3000
+  n_estimators: 2
+  kv_cache: true
+  use_amp: false
+  hybrid_weight_tabicl: 0.40

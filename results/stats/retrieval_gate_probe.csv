@@ -1,0 +1,9 @@
+sampling_mode,k,prosp2024_mean_env_r,prosp2024_cv00_r,prosp2024_sec,loyo_y2023_mean_env_r,loyo_y2023_cv00_r,loyo_y2023_sec,projected_full_16folds_hours_1model
+nested_stratified,1000,0.2288,0.0904,73.19,0.2861,,80.68,0.36
+nested_stratified,3000,0.3415,0.225,75.75,0.3601,,83.05,0.37
+nested_stratified,10000,0.3224,0.2102,113.9,0.4032,,154.79,0.68
+nested_stratified,25000,0.3257,0.2115,241.05,0.4347,,267.59,1.18
+climate_retrieval,1000,0.2142,0.1249,33.61,0.3018,,35.11,0.16
+climate_retrieval,3000,0.2837,0.1785,46.73,0.3253,,48.62,0.22
+climate_retrieval,10000,0.2889,0.193,399.41,0.4058,,438.81,1.94
+climate_retrieval,25000,0.2924,0.1936,1180.86,0.4281,,1086.03,4.85

@@ -1,0 +1,149 @@
+{
+  "mean_env_r": 0.3149776237676695,
+  "std_env_r": 0.13526164760565157,
+  "median_env_r": 0.33127652697957616,
+  "mean_env_spearman": 0.2386214525856637,
+  "mean_env_rmse": 2.719384754348498,
+  "std_env_rmse": 1.0768992187539603,
+  "mean_ndcg_at_10": 0.6764895255851155,
+  "mean_top10_hit_rate": 0.13430901805740733,
+  "n_envs_eval": 22,
+  "n_const_envs": 0,
+  "global_r": 0.4936395302662158,
+  "global_rmse": 2.8489175128076383,
+  "global_mae": 2.3091103358878735,
+  "global_r2": 0.08302313301313147,
+  "n_rows": 9486,
+  "n_envs": 22,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.18418170018779118,
+      "std_env_r": 0.14017936472828268,
+      "median_env_r": 0.20235858114478017,
+      "mean_env_spearman": 0.18668338005023963,
+      "mean_env_rmse": 2.748939760524228,
+      "std_env_rmse": 1.1027801403946722,
+      "mean_ndcg_at_10": 0.641103338107666,
+      "mean_top10_hit_rate": 0.13644708421118798,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.4845068770960053,
+      "global_rmse": 2.8913182290601163,
+      "global_mae": 2.346507956943949,
+      "global_r2": 0.055754275956240384,
+      "n_rows": 8314,
+      "n_envs": 22
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.5931310542435045,
+      "std_env_r": 0.17037284087096666,
+      "median_env_r": 0.6086912362682813,
+      "mean_env_spearman": 0.4657878352677679,
+      "mean_env_rmse": 2.4482474171933126,
+      "std_env_rmse": 0.9332484249600074,
+      "mean_ndcg_at_10": 0.8377498824862397,
+      "mean_top10_hit_rate": 0.21336580086580084,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.5614799399311299,
+      "global_rmse": 2.5277967610200824,
+      "global_mae": 2.043816972867214,
+      "global_r2": 0.24836582841014243,
+      "n_rows": 1172,
+      "n_envs": 22
+    }
+  },
+  "benchmark": "prospective_2024",
+  "model": "catboost",
+  "fit_time_sec": 14.75,
+  "fold_details": [
+    {
+      "best_iteration": 348,
+      "n_features": 191,
+      "top20_features": [
+        {
+          "feature": "wx_mid_tmin_mean",
+          "importance": 7.435942024942531
+        },
+        {
+          "feature": "wx_ws2m_mean",
+          "importance": 7.383113971138261
+        },
+        {
+          "feature": "Longitude",
+          "importance": 4.371748780451974
+        },
+        {
+          "feature": "Latitude",
+          "importance": 3.848040795192652
+        },
+        {
+          "feature": "wx_gdd_sum",
+          "importance": 3.6220294008835676
+        },
+        {
+          "feature": "wx_rh2m_std",
+          "importance": 3.4978547406221074
+        },
+        {
+          "feature": "ec_pc_8",
+          "importance": 2.9391070242328365
+        },
+        {
+          "feature": "soil_E_Depth",
+          "importance": 2.7516752858975098
+        },
+        {
+          "feature": "ec_pc_22",
+          "importance": 2.3308936329925536
+        },
+        {
+          "feature": "ec_pc_16",
+          "importance": 2.132907707235698
+        },
+        {
+          "feature": "wx_early_tmax_mean",
+          "importance": 2.098026520571015
+        },
+        {
+          "feature": "soil_Organic_Matter_LOI",
+          "importance": 2.0714213907413312
+        },
+        {
+          "feature": "ec_pc_3",
+          "importance": 1.9662316397822603
+        },
+        {
+          "feature": "wx_early_precip_sum",
+          "importance": 1.882912242799433
+        },
+        {
+          "feature": "g_pc_0",
+          "importance": 1.715585715159663
+        },
+        {
+          "feature": "wx_qv2m_mean",
+          "importance": 1.6016126347754822
+        },
+        {
+          "feature": "g_pc_1",
+          "importance": 1.5108056191509778
+        },
+        {
+          "feature": "ec_pc_0",
+          "importance": 1.4718564381466503
+        },
+        {
+          "feature": "ec_pc_27",
+          "importance": 1.4194862490318947
+        },
+        {
+          "feature": "wx_vpd_max",
+          "importance": 1.4168372397587423
+        }
+      ],
+      "fold": "2024",
+      "fit_sec": 14.17
+    }
+  ]
+}

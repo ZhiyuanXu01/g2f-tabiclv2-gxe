@@ -1,0 +1,52 @@
+paths:
+  project_root: "."
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  splits_dir: "data/processed/splits"
+
+phenotypes:
+  yield_col: "Yield_Mg_ha"
+  yield_min_exclusive: 0.0
+  yield_max_inclusive: 30.0
+  aux_harvest_traits:
+    - "Stand_Count_plants"
+    - "Pollen_DAP_days"
+    - "Silk_DAP_days"
+    - "Plant_Height_cm"
+    - "Ear_Height_cm"
+    - "Root_Lodging_plants"
+    - "Stalk_Lodging_plants"
+    - "Grain_Moisture"
+    - "Twt_kg_m3"
+    - "Plot_Area_ha"
+
+genotype:
+  encoding: "dosage_0_0.5_1"
+  max_missing_rate: 0.20
+  min_maf: 0.01
+  min_variance: 1.0e-8
+
+weather:
+  sentinel_le: -900.0
+  gdd_base_c: 10.0
+  gdd_cap_c: 30.0
+  kdd_30_c: 30.0
+  kdd_34_c: 34.0
+  frost_c: 5.0
+  dry_precip_mm: 1.0
+  core_vars:
+    - "T2M"
+    - "T2M_MAX"
+    - "T2M_MIN"
+    - "T2MDEW"
+    - "T2MWET"
+    - "RH2M"
+    - "QV2M"
+    - "PS"
+    - "WS2M"
+    - "ALLSKY_SFC_SW_DWN"
+    - "PRECTOTCORR"
+
+splits:
+  lolo_n_splits: 5
+  seed: 42

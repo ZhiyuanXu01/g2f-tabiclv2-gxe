@@ -1,0 +1,10 @@
+{
+  "device": "cuda",
+  "use_amp": true,
+  "n_features": 191,
+  "context_rows": 10000,
+  "total_train_rows": 102153,
+  "n_estimators": 8,
+  "fold": "year_2014",
+  "fit_sec": 26.65
+}

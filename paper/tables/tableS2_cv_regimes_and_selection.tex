@@ -1,0 +1,51 @@
+\begin{table}[!htbp]
+\centering
+\caption{Regime-stratified CV0 and CV00 within-environment Pearson $r$ for single models (Panel~A) and location-clustered 95\% bootstrap contrasts for Top-10\% Hit Rate and NDCG@10 on LGO-5 and LOYO (Panel~B, 45 locations, 5,000 resamples).}
+\label{tab:S2_cv_selection}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}l S[table-format=+1.4] c c S[table-format=+1.4] c c@{}}
+\toprule
+\multicolumn{7}{@{}l}{\textbf{Panel A: Regime-Stratified CV0 (Seen Hybrid) and CV00 (New Hybrid) $r_{\text{env}}$}} \\
+\midrule
+& \multicolumn{2}{c}{\textbf{LGO-5}} & \multicolumn{2}{c}{\textbf{LOYO}} & \multicolumn{2}{c}{\textbf{Prosp.\ 2024 (Desc.)}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+\textbf{Model} & {CV0} & {CV00$^*$} & {CV0} & {CV00} & {CV0} & {CV00} \\
+\midrule
+Residual MLP & 0.2252 & 0.0663 & 0.2230 & {0.0710} & {0.4543} & 0.2009 \\
+CatBoost & 0.3345 & 0.0378 & 0.2673 & {0.1393} & {0.5931} & 0.1842 \\
+LightGBM & 0.3410 & 0.0579 & 0.3288 & {0.2106} & {0.6249} & 0.2500 \\
+E-GBLUP & 0.3755 & 0.1534 & 0.3479 & {0.1497} & {0.5458} & 0.0587 \\
+\midrule
+TabICLv2-Raw (Full) & 0.3114 & -0.0826 & 0.2732 & {0.1304} & {0.5501} & 0.1097 \\
+TabICLv2-TS (Full, 3-seed) & 0.4123 & 0.1272 & 0.3686 & {0.1922} & {0.5300} & 0.1388 \\
+TabICLv2-MM (Full, 3-seed) & 0.4068 & 0.1592 & 0.3645 & {0.1938} & {0.5486} & 0.2258 \\
+\midrule
+Ortho-LGBM (Ridge S1) & 0.4208 & 0.0987 & 0.3773 & {0.2163} & {0.6194} & 0.2295 \\
+Ortho-LGBM (TabICL S1) & 0.4208 & 0.0987 & 0.3773 & {0.2163} & {0.6194} & 0.2295 \\
+Ortho-MM-LGBM (TabICL S1) & 0.4088 & 0.0976 & 0.3745 & {0.2311} & {0.6104} & 0.2554 \\
+\midrule
+\multicolumn{7}{@{}l}{\textbf{Panel B: Location-Clustered Breeding Selection Contrasts (LGO-5 \& LOYO, 45 Locations)}} \\
+\midrule
+\textbf{Metric \& Contrast ($A$ vs.\ $B$)} & {LGO-5 $\Delta$} & {LGO-5 Loc 95\% CI} & {$p_{\text{loc,Holm}}$} & {LOYO $\Delta$} & {LOYO Loc 95\% CI} & {$p_{\text{loc,Holm}}$} \\
+\midrule
+Hit@10\%: TS@Full vs Raw@Full & +0.0517 & [+0.0319, +0.0670] & $3.13\times 10^{-6}$ & +0.0496 & [+0.0375, +0.0619] & $2.04\times 10^{-5}$ \\
+Hit@10\%: O-LGBM vs LightGBM & +0.0482 & [+0.0311, +0.0649] & $4.61\times 10^{-5}$ & +0.0295 & [+0.0193, +0.0399] & 0.0009 \\
+Hit@10\%: TS@Full vs O-LGBM & -0.0078 & [-0.0147, -0.0012] & 0.2560 & -0.0141 & [-0.0211, -0.0071] & 0.0211 \\
+Hit@10\%: TS+All4 vs All4 (Stack) & +0.0187 & [+0.0063, +0.0305] & 0.0012 & +0.0076 & [-0.0002, +0.0154] & 0.1304 \\
+Hit@10\%: TS+O-LG vs O-LG (Stack) & +0.0044 & [-0.0004, +0.0093] & 0.2560 & -0.0006 & [-0.0037, +0.0025] & 0.6663 \\
+Hit@10\%: TS+O-LG vs O-LG (Equal) & +0.0039 & [-0.0009, +0.0089] & 0.2560 & +0.0013 & [-0.0026, +0.0053] & 0.8221 \\
+\midrule
+NDCG@10: TS@Full vs Raw@Full & +0.0308 & [+0.0184, +0.0427] & 0.0011 & +0.0340 & [+0.0251, +0.0435] & $1.80\times 10^{-6}$ \\
+NDCG@10: O-LGBM vs LightGBM & +0.0315 & [+0.0191, +0.0441] & $7.57\times 10^{-6}$ & +0.0147 & [+0.0073, +0.0224] & 0.0023 \\
+NDCG@10: TS@Full vs O-LGBM & -0.0083 & [-0.0151, -0.0015] & 0.0959 & -0.0058 & [-0.0125, +0.0007] & 0.3262 \\
+NDCG@10: TS+All4 vs All4 (Stack) & +0.0098 & [+0.0031, +0.0164] & 0.0465 & +0.0060 & [-0.0003, +0.0124] & 0.1007 \\
+NDCG@10: TS+O-LG vs O-LG (Stack) & +0.0005 & [-0.0034, +0.0043] & 0.3847 & +0.0015 & [-0.0024, +0.0053] & 0.3262 \\
+NDCG@10: TS+O-LG vs O-LG (Equal) & -0.0006 & [-0.0052, +0.0037] & 0.8845 & +0.0027 & [-0.0024, +0.0076] & 0.1722 \\
+\bottomrule
+\end{tabular}
+\vspace{2pt}
+\begin{minipage}{\textwidth}\scriptsize
+$^*$LGO-5 CV00 comprises only 425 rows across 13 valid environments ($n \ge 5$) and is descriptive only.
+\end{minipage}
+\end{table}

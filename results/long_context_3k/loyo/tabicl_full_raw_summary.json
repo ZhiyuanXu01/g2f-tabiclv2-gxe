@@ -1,0 +1,161 @@
+{
+  "mean_env_r": 0.17456187008943597,
+  "std_env_r": 0.15385858895793994,
+  "median_env_r": 0.15346363801778293,
+  "mean_env_spearman": 0.1501166939102698,
+  "mean_env_rmse": 2.527020065804989,
+  "std_env_rmse": 0.9835412571601104,
+  "mean_ndcg_at_10": 0.6445891575921322,
+  "mean_top10_hit_rate": 0.14178641627995284,
+  "n_envs_eval": 272,
+  "n_const_envs": 0,
+  "global_r": 0.4446280402992647,
+  "global_rmse": 2.6699072802779855,
+  "global_mae": 2.123114189249717,
+  "global_r2": 0.1966041617017814,
+  "n_rows": 107941,
+  "n_envs": 272,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.08095641881058792,
+      "std_env_r": 0.2939879835922805,
+      "median_env_r": 0.0535941731084401,
+      "mean_env_spearman": 0.0795973598248127,
+      "mean_env_rmse": 2.5720601937955254,
+      "std_env_rmse": 1.0854207036840424,
+      "mean_ndcg_at_10": 0.7100492032772661,
+      "mean_top10_hit_rate": 0.14520704522478886,
+      "n_envs_eval": 156,
+      "n_const_envs": 0,
+      "global_r": 0.4509852921247832,
+      "global_rmse": 2.6356828474942873,
+      "global_mae": 2.094342197314723,
+      "global_r2": 0.1945292005162068,
+      "n_rows": 14993,
+      "n_envs": 213
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.18852441111346988,
+      "std_env_r": 0.1597213299993498,
+      "median_env_r": 0.1705654063193997,
+      "mean_env_spearman": 0.15926570289438338,
+      "mean_env_rmse": 2.526560343018164,
+      "std_env_rmse": 0.9907056949832739,
+      "mean_ndcg_at_10": 0.6490556843713707,
+      "mean_top10_hit_rate": 0.1393516629312226,
+      "n_envs_eval": 272,
+      "n_const_envs": 0,
+      "global_r": 0.44008605178654203,
+      "global_rmse": 2.675386854818122,
+      "global_mae": 2.127755262485089,
+      "global_r2": 0.19217022089138702,
+      "n_rows": 92948,
+      "n_envs": 272
+    }
+  },
+  "benchmark": "loyo",
+  "model": "tabicl_full_raw",
+  "fit_time_sec": 616.29,
+  "fold_details": [
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 191,
+      "context_rows": 3000,
+      "total_train_rows": 102153,
+      "n_estimators": 8,
+      "fold": "year_2014",
+      "fit_sec": 31.39
+    },
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 191,
+      "context_rows": 3000,
+      "total_train_rows": 97151,
+      "n_estimators": 8,
+      "fold": "year_2015",
+      "fit_sec": 70.36
+    },
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 191,
+      "context_rows": 3000,
+      "total_train_rows": 100526,
+      "n_estimators": 8,
+      "fold": "year_2016",
+      "fit_sec": 45.1
+    },
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 191,
+      "context_rows": 3000,
+      "total_train_rows": 101902,
+      "n_estimators": 8,
+      "fold": "year_2017",
+      "fit_sec": 37.33
+    },
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 190,
+      "context_rows": 3000,
+      "total_train_rows": 93959,
+      "n_estimators": 8,
+      "fold": "year_2018",
+      "fit_sec": 90.19
+    },
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 191,
+      "context_rows": 3000,
+      "total_train_rows": 92400,
+      "n_estimators": 8,
+      "fold": "year_2019",
+      "fit_sec": 79.9
+    },
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 191,
+      "context_rows": 3000,
+      "total_train_rows": 96636,
+      "n_estimators": 8,
+      "fold": "year_2020",
+      "fit_sec": 52.76
+    },
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 191,
+      "context_rows": 3000,
+      "total_train_rows": 94313,
+      "n_estimators": 8,
+      "fold": "year_2021",
+      "fit_sec": 86.06
+    },
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 191,
+      "context_rows": 3000,
+      "total_train_rows": 96103,
+      "n_estimators": 8,
+      "fold": "year_2022",
+      "fit_sec": 67.94
+    },
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 191,
+      "context_rows": 3000,
+      "total_train_rows": 96326,
+      "n_estimators": 8,
+      "fold": "year_2023",
+      "fit_sec": 55.26
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+stage,context_label,context_rows,n_repeats,fit_sec_mean,fit_sec_std,predict_sec_mean,predict_sec_std,total_sec_mean,total_sec_std,peak_vram_gb_mean,peak_vram_gb_std
+stage1_macro_env_tabicl,272_envs,272,3,1.03,0.03,0.47,0.01,1.49,0.02,1.22,0.0
+stage2a_multimodal_encoder,full_train_108k,107941,3,99.81,0.2,0.0,0.0,99.81,0.2,0.321,0.0
+stage2b_tabicl_n8,1K,1000,3,1.42,0.02,27.18,0.05,28.59,0.06,6.126,0.0
+stage2b_tabicl_n8,3K,3000,3,1.66,0.08,52.02,0.55,53.68,0.52,8.244,0.0
+stage2b_tabicl_n8,10K,10000,3,2.48,0.02,74.63,0.42,77.11,0.43,9.616,0.0
+stage2b_tabicl_n8,25K,25000,3,3.87,0.17,191.64,0.51,195.51,0.68,11.131,0.0
+stage2b_tabicl_n8,50K,50000,3,6.37,0.3,645.03,34.99,651.4,34.7,13.531,0.0
+stage2b_tabicl_n8,Full,107941,3,12.04,0.72,804.81,54.88,816.86,55.58,7.993,0.106

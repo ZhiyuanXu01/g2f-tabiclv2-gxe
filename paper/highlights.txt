@@ -1,0 +1,5 @@
+- Macro-environmental variance (65.0% REML ICC) impairs raw TabICLv2 hybrid ranking.
+- Two-stage decomposition lifts both TabICLv2 and LightGBM on LGO-5 and LOYO CV.
+- TabICLv2 scales monotonically to 108K rows on a 16 GB GPU; retrieval hurts.
+- Adding TabICLv2 to Ortho-LGBM lifts r by +0.009 (LGO-5) and +0.007 (LOYO).
+- Conformal calibration fixes bidirectional miscalibration of TabICLv2 quantiles.

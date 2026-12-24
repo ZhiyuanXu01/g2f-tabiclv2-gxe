@@ -1,0 +1,32 @@
+\documentclass[review,12pt,authoryear]{elsarticle}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{etoolbox}
+\usepackage{siunitx}[=v2]
+\robustify\bfseries
+\sisetup{
+  detect-weight = true,
+  detect-inline-weight = math,
+  mode = text,
+  retain-explicit-plus = true
+}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{threeparttable}
+\usepackage{placeins}
+\usepackage{xcolor}
+\usepackage{lineno}
+\usepackage[margin=1in]{geometry}
+\emergencystretch=2em
+\usepackage[colorlinks=true,linkcolor=blue!60!black,citecolor=blue!60!black,urlcolor=blue!60!black]{hyperref}
+
+\journal{Computers and Electronics in Agriculture}
+
+\begin{document}
+\linenumbers
+\input{manuscript_body}
+\end{document}

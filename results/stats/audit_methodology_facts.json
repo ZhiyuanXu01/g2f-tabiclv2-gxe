@@ -1,0 +1,22 @@
+{
+  "official_g2f_2024_metric": "Mean within-environment Pearson correlation (r) across test environments (confirmed via EvalAI competition rules).",
+  "sample_global_context_original": {
+    "mechanism": "Stratified uniform per-Env sampling using numpy.random.default_rng(seed) with independent rng.choice draws across max_context values.",
+    "nested_across_K": false,
+    "fix_applied": "Added sample_global_context_nested using deterministic within-Env permutation + round-robin ordering so 1K < 3K < 10K < 25K < 50K < Full are strictly nested per seed."
+  },
+  "tabfm_two_stage_scope_of_context_budget": "In tabicl_twostage_ortho and tabicl_multimodal_ortho, Stage 1 (all unique training Envs), env-centering, and Stage 2A MultimodalGxENet always train on the full training fold; context budget K subsamples only the in-context support rows supplied to Stage 2(B) TabICLv2.",
+  "ortho_neural_tabicl_differences": "Used different PCA dims (n_g_pcs=48->32, n_ec_pcs=24->24), no 1D-CNN daily weather, MegaEnvDualRetriever (n_mega_envs=4, env_sim=0.65, geno_sim=0.35), and Stage-1 LightGBM Env means (not Stage-1 TabICLv2); therefore excluded from unified scaling/fusion tables.",
+  "gxe_tabfm_hybrid_weight_source": "Fixed prior hyperparameter hybrid_weight_tabicl=0.40 in configs/tabfm_config.yaml blended on top of Stage-1/2 LightGBM; excluded from unified main tables to maintain uniform protocol across all benchmarks.",
+  "baseline_feature_and_tuning_protocol": {
+    "identical_tabular_features_191": [
+      "lightgbm",
+      "catboost",
+      "tabicl_full_raw",
+      "tabicl_twostage_ortho"
+    ],
+    "mlp_features": "128 G PCs + 32 Env PCs + 32 Env base + 1 has_genotype (dual-branch residual MLP)",
+    "egblup_features": "Ridge on 59 Env descriptors (Stage 1) + within-Env centered Gram Ridge on 64 G PCs + 256 GxE Kronecker outer-product terms (Stage 2)",
+    "early_stopping_and_hyperparams": "All baselines use fixed hyperparameters in configs/baseline_config.yaml; early stopping / Ridge grid search uses inner_val_mask (~15% stratified training Envs) strictly inside each training fold, followed by full-fold refit."
+  }
+}

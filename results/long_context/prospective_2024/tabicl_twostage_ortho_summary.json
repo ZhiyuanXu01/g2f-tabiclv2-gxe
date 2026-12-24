@@ -1,0 +1,72 @@
+{
+  "mean_env_r": 0.281431655980885,
+  "std_env_r": 0.1562343314733141,
+  "median_env_r": 0.33371377003992303,
+  "mean_env_spearman": 0.1806739316458109,
+  "mean_env_rmse": 2.76992035632718,
+  "std_env_rmse": 1.0404279963957708,
+  "mean_ndcg_at_10": 0.643534264891295,
+  "mean_top10_hit_rate": 0.10867901608622393,
+  "n_envs_eval": 22,
+  "n_const_envs": 0,
+  "global_r": 0.5228841447228075,
+  "global_rmse": 2.9076336698171636,
+  "global_mae": 2.382319216744673,
+  "global_r2": 0.044835862001280535,
+  "n_rows": 9486,
+  "n_envs": 22,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.16220068014081493,
+      "std_env_r": 0.15354761739004075,
+      "median_env_r": 0.18776759771454427,
+      "mean_env_spearman": 0.15345495639060008,
+      "mean_env_rmse": 2.7997333758993403,
+      "std_env_rmse": 1.067538845335469,
+      "mean_ndcg_at_10": 0.6511222944724513,
+      "mean_top10_hit_rate": 0.10924606159820782,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.5186155281170534,
+      "global_rmse": 2.9542774730314343,
+      "global_mae": 2.4238427367732593,
+      "global_r2": 0.014184133053493864,
+      "n_rows": 8314,
+      "n_envs": 22
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.5360569377824731,
+      "std_env_r": 0.22358723070995556,
+      "median_env_r": 0.5576401974855556,
+      "mean_env_spearman": 0.3621390707485613,
+      "mean_env_rmse": 2.496109492195663,
+      "std_env_rmse": 0.9044840989921806,
+      "mean_ndcg_at_10": 0.7769449927001826,
+      "mean_top10_hit_rate": 0.1653138528138528,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.566024383253815,
+      "global_rmse": 2.552394618937185,
+      "global_mae": 2.087757317838815,
+      "global_r2": 0.23366642963078232,
+      "n_rows": 1172,
+      "n_envs": 22
+    }
+  },
+  "benchmark": "prospective_2024",
+  "model": "tabicl_twostage_ortho",
+  "fit_time_sec": 346.64,
+  "fold_details": [
+    {
+      "device": "cuda",
+      "use_amp": true,
+      "n_features": 191,
+      "stage1_envs": 272,
+      "context_rows": 107941,
+      "total_train_rows": 107941,
+      "n_estimators": 8,
+      "fold": "2024",
+      "fit_sec": 346.64
+    }
+  ]
+}

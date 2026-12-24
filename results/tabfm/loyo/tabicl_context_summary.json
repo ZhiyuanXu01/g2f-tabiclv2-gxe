@@ -1,0 +1,191 @@
+{
+  "mean_env_r": 0.19926846589431518,
+  "std_env_r": 0.15733653076669676,
+  "median_env_r": 0.19389436143425848,
+  "mean_env_spearman": 0.17999957050167223,
+  "mean_env_rmse": 2.6509467710522876,
+  "std_env_rmse": 1.112457903577793,
+  "mean_ndcg_at_10": 0.6716655466541044,
+  "mean_top10_hit_rate": 0.16171246964836403,
+  "n_envs_eval": 272,
+  "n_const_envs": 0,
+  "global_r": 0.3680373093639994,
+  "global_rmse": 2.8301191694340972,
+  "global_mae": 2.2414138491519426,
+  "global_r2": 0.09729330277947335,
+  "n_rows": 107941,
+  "n_envs": 272,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.11348133984546159,
+      "std_env_r": 0.3092271753677939,
+      "median_env_r": 0.11395351495901977,
+      "mean_env_spearman": 0.11884422423351726,
+      "mean_env_rmse": 2.7059171620190567,
+      "std_env_rmse": 1.2210610473275643,
+      "mean_ndcg_at_10": 0.7098511411164935,
+      "mean_top10_hit_rate": 0.17151820220554456,
+      "n_envs_eval": 156,
+      "n_const_envs": 0,
+      "global_r": 0.31316646648912255,
+      "global_rmse": 2.8087440925804525,
+      "global_mae": 2.2347781105021784,
+      "global_r2": 0.08528069659804227,
+      "n_rows": 14993,
+      "n_envs": 213
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.2130754169355844,
+      "std_env_r": 0.1634496833633301,
+      "median_env_r": 0.20841003676963976,
+      "mean_env_spearman": 0.1905254037155506,
+      "mean_env_rmse": 2.6501911574829573,
+      "std_env_rmse": 1.115640038201863,
+      "mean_ndcg_at_10": 0.6767324800902501,
+      "mean_top10_hit_rate": 0.16624475760794952,
+      "n_envs_eval": 272,
+      "n_const_envs": 0,
+      "global_r": 0.3743137282881004,
+      "global_rmse": 2.8335519789954517,
+      "global_mae": 2.2424842286068625,
+      "global_r2": 0.0938313182206082,
+      "n_rows": 92948,
+      "n_envs": 272
+    }
+  },
+  "benchmark": "loyo",
+  "model": "tabicl_context",
+  "fit_time_sec": 926.65,
+  "fold_details": [
+    {
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2014",
+      "fit_sec": 73.55
+    },
+    {
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2015",
+      "fit_sec": 91.85
+    },
+    {
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2016",
+      "fit_sec": 79.5
+    },
+    {
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2017",
+      "fit_sec": 74.76
+    },
+    {
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2018",
+      "fit_sec": 103.91
+    },
+    {
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2019",
+      "fit_sec": 109.32
+    },
+    {
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2020",
+      "fit_sec": 93.8
+    },
+    {
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2021",
+      "fit_sec": 102.41
+    },
+    {
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2022",
+      "fit_sec": 96.08
+    },
+    {
+      "n_features": 81,
+      "n_mega_envs": 4,
+      "context_sizes": [
+        3000,
+        3000,
+        3000,
+        3000
+      ],
+      "n_estimators": 2,
+      "fold": "year_2023",
+      "fit_sec": 96.28
+    }
+  ]
+}

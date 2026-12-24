@@ -1,0 +1,52 @@
+seed: 42
+
+paths:
+  processed_dir: "data/processed"
+  splits_dir: "data/processed/splits"
+  results_dir: "results/baselines"
+
+features:
+  n_g_pcs: 64
+  n_ec_pcs: 32
+  gxe_g_pcs: 16
+  gxe_e_pcs: 16
+  inner_val_frac: 0.15
+
+egblup:
+  alpha_e_grid: [10.0, 30.0, 100.0, 300.0, 1000.0, 3000.0, 10000.0]
+  alpha_g_grid: [0.1, 0.5, 1.0, 5.0, 20.0, 100.0]
+  alpha_ge_grid: [10.0, 100.0, 1000.0, 10000.0, 100000.0]
+
+lightgbm:
+  n_estimators: 2000
+  learning_rate: 0.03
+  num_leaves: 63
+  min_child_samples: 50
+  subsample: 0.8
+  colsample_bytree: 0.7
+  reg_alpha: 1.0
+  reg_lambda: 5.0
+  early_stopping_rounds: 80
+  n_jobs: -1
+
+catboost:
+  iterations: 1500
+  learning_rate: 0.05
+  depth: 5
+  l2_leaf_reg: 6.0
+  rsm: 0.7
+  border_count: 128
+  early_stopping_rounds: 60
+  thread_count: -1
+
+mlp:
+  g_hidden: 128
+  e_hidden: 128
+  embed_dim: 64
+  dropout: 0.35
+  env_noise_std: 0.05
+  lr: 5.0e-4
+  weight_decay: 1.0e-2
+  batch_size: 1024
+  max_epochs: 40
+  patience: 8

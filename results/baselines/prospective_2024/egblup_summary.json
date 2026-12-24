@@ -1,0 +1,76 @@
+{
+  "mean_env_r": 0.1767127771829993,
+  "std_env_r": 0.08174518023580074,
+  "median_env_r": 0.1714458753182051,
+  "mean_env_spearman": 0.13253168439720409,
+  "mean_env_rmse": 2.9608316292213606,
+  "std_env_rmse": 0.7659264577261214,
+  "mean_ndcg_at_10": 0.6336958818104238,
+  "mean_top10_hit_rate": 0.12189022447204607,
+  "n_envs_eval": 22,
+  "n_const_envs": 0,
+  "global_r": 0.24467911926297573,
+  "global_rmse": 2.9648623865585706,
+  "global_mae": 2.3994754805026766,
+  "global_r2": 0.006866318887973066,
+  "n_rows": 9486,
+  "n_envs": 22,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.05868963096543991,
+      "std_env_r": 0.09609866127858108,
+      "median_env_r": 0.029041856640126346,
+      "mean_env_spearman": 0.06819793001582096,
+      "mean_env_rmse": 2.998077535051837,
+      "std_env_rmse": 0.772535634893965,
+      "mean_ndcg_at_10": 0.5945914359379806,
+      "mean_top10_hit_rate": 0.12351242299591046,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.20179253603992295,
+      "global_rmse": 3.007387649412656,
+      "global_mae": 2.4303460804701196,
+      "global_r2": -0.0215792471014582,
+      "n_rows": 8314,
+      "n_envs": 22
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.545806870568645,
+      "std_env_r": 0.175208179359158,
+      "median_env_r": 0.5299203890495255,
+      "mean_env_spearman": 0.40998190996869616,
+      "mean_env_rmse": 2.58272375866903,
+      "std_env_rmse": 0.8668498992936087,
+      "mean_ndcg_at_10": 0.7884992387715596,
+      "mean_top10_hit_rate": 0.19805194805194806,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.501317796106972,
+      "global_rmse": 2.6436284794172216,
+      "global_mae": 2.1804838694708337,
+      "global_r2": 0.17790301812950005,
+      "n_rows": 1172,
+      "n_envs": 22
+    }
+  },
+  "benchmark": "prospective_2024",
+  "model": "egblup",
+  "fit_time_sec": 18.9,
+  "fold_details": [
+    {
+      "best_alpha_e": 10000.0,
+      "best_alpha_g": 0.1,
+      "best_alpha_ge": 100000.0,
+      "ival_env_rmse": 2.4812,
+      "ival_mean_env_r": 0.3356,
+      "n_features": 2559,
+      "block_dims": [
+        2303,
+        126,
+        256
+      ],
+      "fold": "2024",
+      "fit_sec": 18.3
+    }
+  ]
+}

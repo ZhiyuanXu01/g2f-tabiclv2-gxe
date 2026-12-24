@@ -1,0 +1,71 @@
+{
+  "mean_env_r": 0.2606141796349271,
+  "std_env_r": 0.1762516342651965,
+  "median_env_r": 0.31225565072248884,
+  "mean_env_spearman": 0.2173958041803483,
+  "mean_env_rmse": 2.8990634168974463,
+  "std_env_rmse": 1.1300794973074346,
+  "mean_ndcg_at_10": 0.6649475696707755,
+  "mean_top10_hit_rate": 0.14560363886182512,
+  "n_envs_eval": 22,
+  "n_const_envs": 0,
+  "global_r": 0.4564671500672702,
+  "global_rmse": 2.983971074057716,
+  "global_mae": 2.42876677551263,
+  "global_r2": -0.005976527818696731,
+  "n_rows": 9486,
+  "n_envs": 22,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.20087740904776996,
+      "std_env_r": 0.1620173209380574,
+      "median_env_r": 0.21731689456367798,
+      "mean_env_spearman": 0.18629563886094447,
+      "mean_env_rmse": 2.926685279657835,
+      "std_env_rmse": 1.1827354613086625,
+      "mean_ndcg_at_10": 0.6429934938576918,
+      "mean_top10_hit_rate": 0.15645734300290198,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.45533012726391375,
+      "global_rmse": 3.0202011523243915,
+      "global_mae": 2.46058780147403,
+      "global_r2": -0.030303027555588447,
+      "n_rows": 8314,
+      "n_envs": 22
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.45428328791239314,
+      "std_env_r": 0.26720557427716435,
+      "median_env_r": 0.5000731246783052,
+      "mean_env_spearman": 0.38194257471485643,
+      "mean_env_rmse": 2.6115725272296912,
+      "std_env_rmse": 0.9209881106813932,
+      "mean_ndcg_at_10": 0.7990759321916504,
+      "mean_top10_hit_rate": 0.19036796536796538,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.4704166097076849,
+      "global_rmse": 2.7131061851339027,
+      "global_mae": 2.2030329787181913,
+      "global_r2": 0.13412381886252345,
+      "n_rows": 1172,
+      "n_envs": 22
+    }
+  },
+  "benchmark": "prospective_2024",
+  "model": "mlp",
+  "fit_time_sec": 26.91,
+  "fold_details": [
+    {
+      "device": "cpu",
+      "best_epoch": 4,
+      "inner_val_mean_env_rmse": 2.653,
+      "inner_val_mean_env_r": 0.2342,
+      "g_dim": 65,
+      "e_dim": 126,
+      "fold": "2024",
+      "fit_sec": 26.3
+    }
+  ]
+}

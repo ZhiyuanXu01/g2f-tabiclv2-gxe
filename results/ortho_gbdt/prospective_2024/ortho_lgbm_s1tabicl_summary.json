@@ -1,0 +1,67 @@
+{
+  "mean_env_r": 0.35987642639132517,
+  "std_env_r": 0.09111251145095592,
+  "median_env_r": 0.38476749654022213,
+  "mean_env_spearman": 0.27366137716030636,
+  "mean_env_rmse": 2.7391690904256443,
+  "std_env_rmse": 1.0455972787777208,
+  "mean_ndcg_at_10": 0.6948282993894045,
+  "mean_top10_hit_rate": 0.17571031243119906,
+  "n_envs_eval": 22,
+  "n_const_envs": 0,
+  "global_r": 0.5482668095806787,
+  "global_rmse": 2.866468216849463,
+  "global_mae": 2.349216836110942,
+  "global_r2": 0.07169029402092808,
+  "n_rows": 9486,
+  "n_envs": 22,
+  "by_regime": {
+    "CV00_newG_newE": {
+      "mean_env_r": 0.22949046666785,
+      "std_env_r": 0.12834326158654302,
+      "median_env_r": 0.218836210175695,
+      "mean_env_spearman": 0.21824196659128148,
+      "mean_env_rmse": 2.772150168214883,
+      "std_env_rmse": 1.0679060784513368,
+      "mean_ndcg_at_10": 0.7047572123381335,
+      "mean_top10_hit_rate": 0.18173800263240134,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.5373023026783693,
+      "global_rmse": 2.9129526704244135,
+      "global_mae": 2.3899315337715223,
+      "global_r2": 0.04157067195545505,
+      "n_rows": 8314,
+      "n_envs": 22
+    },
+    "CV0_seenG_newE": {
+      "mean_env_r": 0.6194091872213385,
+      "std_env_r": 0.16549751697658105,
+      "median_env_r": 0.6614751674090954,
+      "mean_env_spearman": 0.5149784329764078,
+      "mean_env_rmse": 2.4701529420180446,
+      "std_env_rmse": 0.9356339588617791,
+      "mean_ndcg_at_10": 0.8350598955360183,
+      "mean_top10_hit_rate": 0.21904761904761905,
+      "n_envs_eval": 22,
+      "n_const_envs": 0,
+      "global_r": 0.6178037092557438,
+      "global_rmse": 2.51214103742073,
+      "global_mae": 2.060392607143308,
+      "global_r2": 0.2576473789105682,
+      "n_rows": 1172,
+      "n_envs": 22
+    }
+  },
+  "benchmark": "prospective_2024",
+  "model": "ortho_lgbm_s1tabicl",
+  "fit_time_sec": 30.75,
+  "fold_details": [
+    {
+      "fold": "2024",
+      "best_iteration": 1067,
+      "n_features": 191,
+      "fit_sec": 30.75
+    }
+  ]
+}

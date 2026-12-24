@@ -1,0 +1,12 @@
+{
+  "device": "cuda",
+  "use_amp": true,
+  "sampling_mode": "nested_stratified",
+  "n_features": 191,
+  "stage1_envs": 216,
+  "context_rows": 50000,
+  "total_train_rows": 86304,
+  "n_estimators": 8,
+  "fold": "fold_3",
+  "fit_sec": 592.5
+}

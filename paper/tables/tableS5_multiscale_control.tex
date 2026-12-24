@@ -1,0 +1,28 @@
+\begin{table}[!htbp]
+\centering
+\caption{Matched-member ($M=3$) control comparing same-tier 3-seed ensembles against multi-scale 3-tier ensembles under equal-weight averaging and cross-fitted orthogonal stacking.}
+\label{tab:S5_multiscale}
+\scriptsize
+\setlength{\tabcolsep}{1.15pt}
+\begin{tabular}{@{}lllcccccc@{}}
+\toprule
+\textbf{Var.} & \textbf{Type} & \textbf{Ensemble ($M=3$)} & \textbf{LGO-5 Eq.} & \textbf{LGO-5 Stk.} & \textbf{LOYO Eq.} & \textbf{LOYO Stk.} & \textbf{2024 Eq.} & \textbf{2024 Stk.} \\
+\midrule
+TS & Same & 10Kx3 & 0.3732 & 0.3732 & 0.3240 & 0.3240 & 0.3349 & 0.3361 \\
+TS & Same & 25Kx3 & 0.4065 & 0.4064 & 0.3520 & 0.3519 & 0.3366 & 0.3366 \\
+TS & Same & 50Kx3 & 0.4167 & 0.4166 & 0.3616 & 0.3615 & 0.3194 & 0.3194 \\
+TS & Same & Fullx3 & 0.4142 & 0.4142 & 0.3536 & 0.3534 & 0.2689 & 0.2688 \\
+TS & Multi & 10K+25K+50K & $0.4002{\pm}0.0071$ & $0.4074{\pm}0.0044$ & $0.3437{\pm}0.0059$ & $0.3498{\pm}0.0030$ & $0.3258{\pm}0.0218$ & $0.3187{\pm}0.0204$ \\
+TS & Multi & 10K+25K+FULL & $0.4087{\pm}0.0040$ & $0.4176{\pm}0.0009$ & $0.3514{\pm}0.0027$ & $0.3572{\pm}0.0009$ & $0.3144{\pm}0.0208$ & $0.2932{\pm}0.0224$ \\
+TS & Multi & 25K+50K+FULL & $0.4163{\pm}0.0014$ & $0.4179{\pm}0.0006$ & $0.3585{\pm}0.0008$ & $0.3590{\pm}0.0007$ & $0.3077{\pm}0.0177$ & $0.2992{\pm}0.0173$ \\
+\midrule
+MM & Same & 10Kx3 & 0.3857 & 0.3857 & 0.3392 & 0.3391 & 0.3316 & 0.3327 \\
+MM & Same & 25Kx3 & 0.4074 & 0.4074 & 0.3620 & 0.3620 & 0.3617 & 0.3623 \\
+MM & Same & 50Kx3 & 0.4169 & 0.4168 & 0.3673 & 0.3673 & 0.3595 & 0.3595 \\
+MM & Same & Fullx3 & 0.4185 & 0.4184 & 0.3633 & 0.3629 & 0.3457 & 0.3454 \\
+MM & Multi & 10K+25K+50K & $0.3973{\pm}0.0048$ & $0.4016{\pm}0.0036$ & $0.3486{\pm}0.0058$ & $0.3515{\pm}0.0047$ & $0.3401{\pm}0.0281$ & $0.3435{\pm}0.0230$ \\
+MM & Multi & 10K+25K+FULL & $0.4042{\pm}0.0026$ & $0.4105{\pm}0.0015$ & $0.3542{\pm}0.0035$ & $0.3582{\pm}0.0024$ & $0.3425{\pm}0.0204$ & $0.3436{\pm}0.0120$ \\
+MM & Multi & 25K+50K+FULL & $0.4082{\pm}0.0018$ & $0.4097{\pm}0.0017$ & $0.3575{\pm}0.0028$ & $0.3578{\pm}0.0028$ & $0.3461{\pm}0.0134$ & $0.3448{\pm}0.0122$ \\
+\bottomrule
+\end{tabular}
+\end{table}

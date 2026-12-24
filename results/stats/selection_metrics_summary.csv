@@ -1,0 +1,64 @@
+benchmark,benchmark_display,model_key,model_label,n_envs,mean_env_r,top10_hit_rate,ndcg_at_10
+lolo,LGO-5,egblup,E-GBLUP,272,0.3728,0.2379,0.7132
+lolo,LGO-5,lightgbm,LightGBM,272,0.3388,0.2177,0.7015
+lolo,LGO-5,catboost,CatBoost,272,0.3327,0.2167,0.7028
+lolo,LGO-5,mlp,MLP,272,0.2221,0.1694,0.661
+lolo,LGO-5,tabicl_raw_full,TabICLv2-Raw (Full),272,0.3093,0.2064,0.6939
+lolo,LGO-5,ts_full_avg,"TabICLv2-TS (Full, 3-seed)",272,0.4142,0.2596,0.7258
+lolo,LGO-5,mm_full_avg,"TabICLv2-MM (Full, 3-seed)",272,0.4185,0.2639,0.7346
+lolo,LGO-5,ortho_lgbm_s1t,Ortho-LGBM (TabICL S1),272,0.418,0.2659,0.7329
+lolo,LGO-5,ortho_mm_lgbm,Ortho-MM-LGBM (TabICL S1),272,0.4063,0.2554,0.7301
+lolo,LGO-5,ens_all4_cf,All 4 Baselines (Stack),272,0.3873,0.248,0.7188
+lolo,LGO-5,ens_all4_eq,All 4 Baselines (Equal),272,0.3782,0.2395,0.7157
+lolo,LGO-5,ens_ts_all4_cf,TS@Full + All 4 (Stack),272,0.4236,0.2667,0.7285
+lolo,LGO-5,ens_ts_all4_eq,TS@Full + All 4 (Equal),272,0.4039,0.2513,0.7228
+lolo,LGO-5,ens_mm_all4_cf,MM@Full + All 4 (Stack),272,0.4244,0.2684,0.7344
+lolo,LGO-5,ens_ts_lgb_egb_cf,TS@Full + LGBM + E-GBLUP (Stack),272,0.4249,0.2662,0.7318
+lolo,LGO-5,ens_ts_olgbm_cf,TS@Full + Ortho-LGBM (Stack),272,0.4279,0.2702,0.7334
+lolo,LGO-5,ens_ts_olgbm_eq,TS@Full + Ortho-LGBM (Equal),272,0.4279,0.2698,0.7323
+lolo,LGO-5,ts_full_3seed_mean,"TabICLv2-TS (Full, 3-seed mean)",272,0.4104,0.2581,0.7246
+lolo,LGO-5,mm_full_3seed_mean,"TabICLv2-MM (Full, 3-seed mean)",272,0.405,0.2551,0.7287
+lolo,LGO-5,ens_ts_olgbm_egb_eq,TS@Full + Ortho-LGBM + E-GBLUP (Equal),272,0.4258,0.2664,0.7329
+lolo,LGO-5,ens_mm_olgbm_egb_eq,MM@Full + Ortho-LGBM + E-GBLUP (Equal),272,0.4262,0.268,0.7358
+loyo,LOYO,egblup,E-GBLUP,272,0.3104,0.2104,0.6779
+loyo,LOYO,lightgbm,LightGBM,272,0.3171,0.2209,0.7053
+loyo,LOYO,catboost,CatBoost,272,0.2534,0.1951,0.6873
+loyo,LOYO,mlp,MLP,272,0.2023,0.1656,0.6636
+loyo,LOYO,tabicl_raw_full,TabICLv2-Raw (Full),272,0.2529,0.1866,0.6801
+loyo,LOYO,ts_full_avg,"TabICLv2-TS (Full, 3-seed)",272,0.3536,0.2386,0.7154
+loyo,LOYO,mm_full_avg,"TabICLv2-MM (Full, 3-seed)",272,0.3633,0.2436,0.7225
+loyo,LOYO,ortho_lgbm_s1t,Ortho-LGBM (TabICL S1),272,0.3639,0.2504,0.7199
+loyo,LOYO,ortho_mm_lgbm,Ortho-MM-LGBM (TabICL S1),272,0.363,0.2443,0.7213
+loyo,LOYO,ens_all4_cf,All 4 Baselines (Stack),272,0.3477,0.2428,0.7134
+loyo,LOYO,ens_all4_eq,All 4 Baselines (Equal),272,0.3362,0.2344,0.7092
+loyo,LOYO,ens_ts_all4_cf,TS@Full + All 4 (Stack),272,0.362,0.2504,0.7194
+loyo,LOYO,ens_ts_all4_eq,TS@Full + All 4 (Equal),272,0.3575,0.2432,0.7175
+loyo,LOYO,ens_mm_all4_cf,MM@Full + All 4 (Stack),272,0.3695,0.2497,0.7244
+loyo,LOYO,ens_ts_lgb_egb_cf,TS@Full + LGBM + E-GBLUP (Stack),272,0.3679,0.2486,0.7238
+loyo,LOYO,ens_ts_olgbm_cf,TS@Full + Ortho-LGBM (Stack),272,0.3716,0.2497,0.7214
+loyo,LOYO,ens_ts_olgbm_eq,TS@Full + Ortho-LGBM (Equal),272,0.3721,0.2517,0.7226
+loyo,LOYO,ts_full_3seed_mean,"TabICLv2-TS (Full, 3-seed mean)",272,0.3497,0.2363,0.7141
+loyo,LOYO,mm_full_3seed_mean,"TabICLv2-MM (Full, 3-seed mean)",272,0.3485,0.2378,0.7183
+loyo,LOYO,ens_ts_olgbm_egb_eq,TS@Full + Ortho-LGBM + E-GBLUP (Equal),272,0.3686,0.2486,0.7214
+loyo,LOYO,ens_mm_olgbm_egb_eq,MM@Full + Ortho-LGBM + E-GBLUP (Equal),272,0.372,0.2526,0.723
+prospective_2024,Prospective 2024,egblup,E-GBLUP,22,0.1767,0.1219,0.6337
+prospective_2024,Prospective 2024,lightgbm,LightGBM,22,0.3625,0.1698,0.6872
+prospective_2024,Prospective 2024,catboost,CatBoost,22,0.315,0.1343,0.6765
+prospective_2024,Prospective 2024,mlp,MLP,22,0.2606,0.1456,0.6649
+prospective_2024,Prospective 2024,tabicl_raw_full,TabICLv2-Raw (Full),22,0.274,0.145,0.6385
+prospective_2024,Prospective 2024,ts_full_avg,"TabICLv2-TS (Full, 3-seed)",22,0.2689,0.0885,0.6471
+prospective_2024,Prospective 2024,mm_full_avg,"TabICLv2-MM (Full, 3-seed)",22,0.3457,0.1421,0.6783
+prospective_2024,Prospective 2024,ortho_lgbm_s1t,Ortho-LGBM (TabICL S1),22,0.3599,0.1757,0.6948
+prospective_2024,Prospective 2024,ortho_mm_lgbm,Ortho-MM-LGBM (TabICL S1),22,0.3666,0.1801,0.692
+prospective_2024,Prospective 2024,ens_all4_cf,All 4 Baselines (Stack),22,0.3117,0.152,0.681
+prospective_2024,Prospective 2024,ens_all4_eq,All 4 Baselines (Equal),22,0.3256,0.1568,0.6884
+prospective_2024,Prospective 2024,ens_ts_all4_cf,TS@Full + All 4 (Stack),22,0.2927,0.1437,0.6625
+prospective_2024,Prospective 2024,ens_ts_all4_eq,TS@Full + All 4 (Equal),22,0.3345,0.1636,0.6857
+prospective_2024,Prospective 2024,ens_mm_all4_cf,MM@Full + All 4 (Stack),22,0.3343,0.1548,0.6717
+prospective_2024,Prospective 2024,ens_ts_lgb_egb_cf,TS@Full + LGBM + E-GBLUP (Stack),22,0.2874,0.1424,0.6617
+prospective_2024,Prospective 2024,ens_ts_olgbm_cf,TS@Full + Ortho-LGBM (Stack),22,0.3455,0.1617,0.6708
+prospective_2024,Prospective 2024,ens_ts_olgbm_eq,TS@Full + Ortho-LGBM (Equal),22,0.337,0.1483,0.6602
+prospective_2024,Prospective 2024,ts_full_3seed_mean,"TabICLv2-TS (Full, 3-seed mean)",22,0.2632,0.0947,0.6481
+prospective_2024,Prospective 2024,mm_full_3seed_mean,"TabICLv2-MM (Full, 3-seed mean)",22,0.3264,0.1362,0.6698
+prospective_2024,Prospective 2024,ens_ts_olgbm_egb_eq,TS@Full + Ortho-LGBM + E-GBLUP (Equal),22,0.2904,0.1339,0.6545
+prospective_2024,Prospective 2024,ens_mm_olgbm_egb_eq,MM@Full + Ortho-LGBM + E-GBLUP (Equal),22,0.3116,0.1462,0.6649

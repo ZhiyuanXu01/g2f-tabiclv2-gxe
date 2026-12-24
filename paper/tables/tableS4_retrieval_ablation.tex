@@ -1,0 +1,19 @@
+\begin{table}[!htbp]
+\centering
+\caption{Controlled same-architecture ablation on TabICLv2-TS (seed~42) comparing nested stratified sampling against 6-cluster climate retrieval using strictly environmental covariates (zero test-label or genotype leakage).}
+\label{tab:S4_retrieval}
+\footnotesize
+\setlength{\tabcolsep}{4.8pt}
+\begin{tabular}{@{}l *{4}{S[table-format=1.4]} *{2}{S[table-format=1.2]}@{}}
+\toprule
+& \multicolumn{2}{c}{\textbf{Prosp.\ 2024 $r_{\text{env}}$}} & \multicolumn{2}{c}{\textbf{LOYO Fold 9 (2023) $r_{\text{env}}$}} & \multicolumn{2}{c}{\textbf{Projected 16-Fold Time (h)}} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+\textbf{Context $K$} & {Nested Strat.} & {Climate Retr.} & {Nested Strat.} & {Climate Retr.} & {Nested Strat.} & {Climate Retr.} \\
+\midrule
+1K & 0.2288 & 0.2142 & 0.2861 & 0.3018 & 0.36 & 0.16 \\
+3K & 0.3415 & 0.2837 & 0.3601 & 0.3253 & 0.37 & 0.22 \\
+10K & 0.3224 & 0.2889 & 0.4032 & 0.4058 & 0.68 & 1.94 \\
+25K & 0.3257 & 0.2924 & 0.4347 & 0.4281 & 1.18 & 4.85 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,64 @@
+{
+  "protocol_version": "phase_b_v1",
+  "created_before_multiseed_runs": true,
+  "primary_benchmarks": ["lolo", "loyo"],
+  "descriptive_only": ["prospective_2024", "lolo_CV00"],
+  "primary_model": "tabicl_twostage_ortho",
+  "secondary_extension": "tabicl_multimodal_ortho",
+  "seeds": [42, 1042, 2042],
+  "seed_sampling_modes": {
+    "42": "stratified",
+    "1042": "nested_stratified",
+    "2042": "nested_stratified"
+  },
+  "excluded_legacy_models": [
+    "ortho_neural_tabicl",
+    "retr_3k",
+    "gxe_tabfm_hybrid",
+    "tabicl_global",
+    "tabicl_context",
+    "neural_tabicl",
+    "tabpfn_context"
+  ],
+  "retrieval_ablation_decision": {
+    "choice": "Option_A_plus_controlled_negative_ablation",
+    "evidence_file": "results/stats/retrieval_gate_probe.json",
+    "summary": "Same-architecture climate_retrieval (n_clusters=6) underperformed nested_stratified at all 4 tiers (1K-25K) on prospective_2024 while taking 4.1x longer at 25K (4.85h vs 1.18h projected for 16 folds); retained solely as controlled negative ablation."
+  },
+  "sweet_spot_rule": {
+    "tiers_ordered": ["1K", "3K", "10K", "25K", "50K", "Full"],
+    "retention_threshold": 0.90,
+    "alpha": 0.05,
+    "standalone_models": [
+      {"name": "tabicl_twostage_ortho", "ref": "1K"},
+      {"name": "tabicl_multimodal_ortho", "ref": "1K"}
+    ],
+    "fusion_models": [
+      {"name": "ts_plus_lgbm_egblup_cross_fitted_ortho", "ref": "ens_lgbm_egblup_cross_fitted_ortho"},
+      {"name": "ts_plus_all_4_baselines_cross_fitted_ortho", "ref": "ens_all_4_baselines_cross_fitted_ortho"}
+    ],
+    "benchmarks_for_joint_k_star": ["lolo", "loyo"],
+    "criterion_1_retention": "Gain(K) >= 0.90 * Gain(Full) where Gain(K) = r(K) - r_ref (requires Gain(Full) > 0)",
+    "criterion_2_noninferiority": "Paired two-sided Env Wilcoxon Holm-adjusted p_holm >= 0.05 within the 5-comparison {1K..50K} vs Full family OR Location-clustered 95% bootstrap CI of Delta r(K - Full) contains 0.0 (both reported explicitly).",
+    "joint_rule": "K*_joint = max(K*_lolo, K*_loyo)",
+    "cost_axis_source": "results/stats/controlled_gpu_timing.csv"
+  },
+  "statistical_inference": {
+    "aggregation_across_seeds": "3-seed averaged per-Env Pearson r aligned by Env with Location mapping (45 locations on lolo/loyo, 22 on prospective_2024).",
+    "holm_scope": "Within each (benchmark, family)",
+    "location_bootstrap_resamples": 5000,
+    "location_bootstrap_seed": 42,
+    "hypothesis_families": [
+      "F1_Orthogonalization",
+      "F2a_Raw_vs_Baselines",
+      "F2b_TS_vs_Controls",
+      "F2c_MM_vs_Controls",
+      "F3a_TS_Scaling_vs_Full",
+      "F3b_MM_Scaling_vs_Full",
+      "F4_Multimodal_CNN_Extension",
+      "F5a_Fusion_ValueAdd",
+      "F5b_Fusion_Scaling_vs_Full",
+      "F6_MultiScale_vs_MultiSeed"
+    ]
+  }
+}

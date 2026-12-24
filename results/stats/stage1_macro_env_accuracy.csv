@@ -1,0 +1,25 @@
+benchmark,benchmark_display,n_envs,model_key,model_label,macro_env_r,macro_env_rmse,macro_env_mae,macro_env_bias
+lolo,LGO-5,272,egblup,E-GBLUP (Ridge S1),0.3178,2.4448,1.8862,0.0491
+lolo,LGO-5,272,ortho_ridge_s1,Ortho-LGBM (Ridge S1),0.3315,2.4061,1.8711,0.0467
+lolo,LGO-5,272,tabicl_s1_seed42,TabICLv2 Stage 1 (seed 42),0.5114,2.1213,1.5792,0.0027
+lolo,LGO-5,272,tabicl_s1_3seed,TabICLv2 Stage 1 (3-seed avg),0.5106,2.1227,1.5808,-0.0088
+lolo,LGO-5,272,lightgbm,LightGBM (raw Env mean),0.467,2.198,1.6925,0.0158
+lolo,LGO-5,272,catboost,CatBoost (raw Env mean),0.4958,2.136,1.5793,-0.0063
+lolo,LGO-5,272,mlp,MLP (raw Env mean),0.4784,2.2629,1.6715,0.1293
+lolo,LGO-5,272,tabicl_raw_full,TabICLv2-Raw@Full (Env mean),0.4717,2.1831,1.6469,-0.1488
+loyo,LOYO,272,egblup,E-GBLUP (Ridge S1),0.3713,2.313,1.8397,0.1011
+loyo,LOYO,272,ortho_ridge_s1,Ortho-LGBM (Ridge S1),0.3735,2.3066,1.8392,0.0813
+loyo,LOYO,272,tabicl_s1_seed42,TabICLv2 Stage 1 (seed 42),0.4615,2.193,1.7093,0.0026
+loyo,LOYO,272,tabicl_s1_3seed,TabICLv2 Stage 1 (3-seed avg),0.4596,2.1964,1.7104,-0.0036
+loyo,LOYO,272,lightgbm,LightGBM (raw Env mean),0.4367,2.2334,1.7283,-0.1357
+loyo,LOYO,272,catboost,CatBoost (raw Env mean),0.5091,2.1197,1.6381,-0.0914
+loyo,LOYO,272,mlp,MLP (raw Env mean),0.4851,2.2191,1.7235,-0.0192
+loyo,LOYO,272,tabicl_raw_full,TabICLv2-Raw@Full (Env mean),0.5046,2.1286,1.7092,-0.1933
+prospective_2024,Prospective 2024,22,egblup,E-GBLUP (Ridge S1),0.458,2.2701,2.0306,0.0169
+prospective_2024,Prospective 2024,22,ortho_ridge_s1,Ortho-LGBM (Ridge S1),0.5171,2.631,2.1223,-1.4392
+prospective_2024,Prospective 2024,22,tabicl_s1_seed42,TabICLv2 Stage 1 (seed 42),0.6482,2.3604,1.8995,-1.4098
+prospective_2024,Prospective 2024,22,tabicl_s1_3seed,TabICLv2 Stage 1 (3-seed avg),0.6486,2.3522,1.8798,-1.3997
+prospective_2024,Prospective 2024,22,lightgbm,LightGBM (raw Env mean),0.6617,2.0664,1.6223,-0.8776
+prospective_2024,Prospective 2024,22,catboost,CatBoost (raw Env mean),0.5977,2.3226,1.8487,-1.178
+prospective_2024,Prospective 2024,22,mlp,MLP (raw Env mean),0.5624,2.5446,2.1228,-1.4598
+prospective_2024,Prospective 2024,22,tabicl_raw_full,TabICLv2-Raw@Full (Env mean),0.6152,2.4421,1.9795,-1.4561

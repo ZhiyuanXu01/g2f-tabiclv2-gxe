@@ -1,0 +1,46 @@
+seed: 42
+
+paths:
+  processed_dir: "data/processed"
+  splits_dir: "data/processed/splits"
+  baselines_dir: "results/baselines"
+  conformal_baselines_dir: "results/conformal"
+  results_dir: "results/long_context"
+  hf_cache: ".hf_cache"
+
+features:
+  n_g_pcs: 64
+  neural_g_pcs: 128
+  n_ec_pcs: 32
+  weather_seq_len: 128
+  inner_val_frac: 0.15
+
+tabicl_long:
+  n_estimators: 8
+  stage1_env_n_estimators: 16
+  batch_size: 1
+  kv_cache: false
+  use_amp: true
+  use_fa3: false
+  offload_mode: "auto"
+  max_pinned_memory_mb: 0.0
+  disk_offload_dir: ".tabicl_rocm_offload"
+  predict_chunk_size: 100000
+  quantile_alphas: [0.025, 0.05, 0.10, 0.50, 0.90, 0.95, 0.975]
+
+scaling_study:
+  context_sizes: [1000, 3000, 10000, 25000, 50000, -1]
+
+multimodal_encoder:
+  g_hidden: 192
+  e_static_hidden: 128
+  cnn_channels: 48
+  embed_dim: 64
+  dropout: 0.35
+  env_noise_std: 0.05
+  lr: 5.0e-4
+  weight_decay: 1.0e-2
+  batch_size: 1024
+  max_epochs: 30
+  patience: 6
+  neural_pca_dims: 24

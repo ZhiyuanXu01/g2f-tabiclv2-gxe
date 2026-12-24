@@ -1,0 +1,17 @@
+[
+  {
+    "benchmark": "prospective_2024",
+    "model": "tabicl_twostage_ortho",
+    "mean_env_r": 0.2142,
+    "std_env_r": 0.1477,
+    "mean_env_spearman": 0.1666,
+    "mean_env_rmse": 2.7907,
+    "global_r": 0.5139,
+    "global_rmse": 2.9218,
+    "ndcg_at_10": 0.6672,
+    "top10_hit_rate": 0.1099,
+    "CV0_env_r": 0.4035,
+    "CV00_env_r": 0.1249,
+    "fit_time_sec": 27.03
+  }
+]
