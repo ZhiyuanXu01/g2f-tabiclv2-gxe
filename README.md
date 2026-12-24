@@ -1,10 +1,14 @@
 # What Do Tabular Foundation Models Add to Multi-Environment Maize Yield Prediction?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25602145.svg)](https://doi.org/10.5281/zenodo.25602145)
+
 Reproducible codebase, statistical pipelines, figure/table generators, and LaTeX manuscript sources for:
 
 > **What do tabular foundation models add to multi-environment maize yield prediction? Decomposition, context scaling, and complementarity**  
 > Author: Zhiyuan Xu (Independent Researcher; `zhiyuan.xu01@outlook.com`)  
-> Target Journal: *Computers and Electronics in Agriculture* (Elsevier)
+> Target Journal: *Computers and Electronics in Agriculture* (Elsevier)  
+> Code Repository: [github.com/ZhiyuanXu01/g2f-tabiclv2-gxe](https://github.com/ZhiyuanXu01/g2f-tabiclv2-gxe)  
+> Zenodo Archive DOI: [`10.5281/zenodo.25602145`](https://doi.org/10.5281/zenodo.25602145)
 
 ---
 
@@ -63,8 +67,10 @@ All scripts resolve the repository root automatically via `Path(__file__).resolv
 
 ---
 
-## 5. Pre-Submission Checklist for GitHub / Zenodo Release
+## 5. Archival & Citation
 
-Before public archival upon manuscript submission/acceptance:
-1. Exclude raw/processed G2F data files (linked directly via CyVerse DOI `10.25739/78mn-4394`) and local `.venv_rocm/`, `.hf_cache/`, `.tabicl_rocm_offload/`, `.tmp/`, and cache directories via `.gitignore`.
-2. Tag a GitHub release (e.g., `v1.0.0`) and mint a persistent Zenodo DOI, then update the Data and Code Availability section in `paper/manuscript_body.tex` (and `paper/cover_letter.tex` / `.txt`).
+- **Code Archive (Zenodo):** Zhiyuan Xu. *g2f-tabiclv2-gxe: What do tabular foundation models add to multi-environment maize yield prediction? Decomposition, context scaling, and complementarity.* DOI: [`10.5281/zenodo.25602145`](https://doi.org/10.5281/zenodo.25602145).
+- **Source Repository (GitHub):** [https://github.com/ZhiyuanXu01/g2f-tabiclv2-gxe](https://github.com/ZhiyuanXu01/g2f-tabiclv2-gxe).
+- **Public Dataset (CyVerse):** Genomes to Fields (G2F) 2024 Maize G×E Prediction Competition archive. DOI: [`10.25739/78mn-4394`](https://doi.org/10.25739/78mn-4394).
+
+Raw/processed G2F data files (linked directly via CyVerse DOI) and local caches/environments (`.venv_rocm/`, `.hf_cache/`, `.tabicl_rocm_offload/`, `.tmp/`, `results/**/*.parquet`) are intentionally excluded via `.gitignore`.
