@@ -7,14 +7,6 @@
 \cortext[cor1]{Corresponding author.}
 \address[inst1]{Independent Researcher}
 
-\begin{highlights}
-\item Macro-environmental variance (65.0\% REML ICC) impairs raw TabICLv2 hybrid ranking.
-\item Two-stage decomposition lifts both TabICLv2 and LightGBM on LGO-5 and LOYO CV.
-\item TabICLv2 scales monotonically to 108K rows on a 16 GB GPU; retrieval hurts.
-\item Adding TabICLv2 to Ortho-LGBM lifts $r$ by $+0.009$ (LGO-5) and $+0.007$ (LOYO).
-\item Conformal calibration fixes bidirectional miscalibration of TabICLv2 quantiles.
-\end{highlights}
-
 \begin{abstract}
 Tabular foundation models perform training-free in-context learning on large tables, yet their specific value in multi-environment crop breeding trials---where macro-environmental yield differences dominate genotype-by-environment ($\text{G}\times\text{E}$) signal---remains unclear. Using the Genomes to Fields (G2F) maize network ($107{,}941$ historical environment--hybrid records across $272$ environments, $45$ locations, and $5{,}027$ hybrids in 2014--2023; plus $9{,}486$ prospective 2024 records across $22$ environments), unbalanced restricted maximum likelihood (REML) decomposition shows that $64.98\%$ of phenotypic yield variance resides between environments ($\text{ICC}_E = 0.6498$). Applied directly to raw yield, long-context TabICLv2 ranks hybrids poorly within environments ($r_{\text{env}} = 0.3093$ in 5-fold leave-location-group-out [LGO-5] and $0.2529$ in leave-one-year-out [LOYO] cross-validation). Separating macro-environmental mean estimation (Stage~1) from within-environment residual ranking (Stage~2) raises TabICLv2 to $0.4104\pm 0.0009$ (LGO-5) and $0.3497\pm 0.0011$ (LOYO) across three seeds, outperforming un-decomposed E-GBLUP, LightGBM, CatBoost, and Residual MLP. However, applying the same two-stage decomposition to LightGBM (Ortho-LGBM) yields $0.4180$ (LGO-5) and $0.3639$ (LOYO), showing that residual decomposition is a model-agnostic inductive bias rather than a unique foundation-model advantage. Nevertheless, TabICLv2 contributes three verified strengths: (i) Stage-1 macro-environment accuracy ($r_{\text{macro}}=0.5106$ on LGO-5); (ii) monotonic full-cohort context scaling on a 16\,GB consumer GPU via hardware-adaptive tensor offload (outperforming climate-cluster retrieval); and (iii) statistically significant cross-paradigm complementarity when combined with Ortho-LGBM ($+0.0091$ LGO-5, $+0.0069$ LOYO; $p_{\text{loc,Holm}}\le 0.0042$), persisting under equal-weight averaging. Finally, conformal calibration corrects bidirectional miscalibration of native TabICLv2 quantiles.
 \end{abstract}

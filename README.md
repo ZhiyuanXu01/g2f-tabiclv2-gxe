@@ -61,7 +61,7 @@ All scripts resolve the repository root automatically via `Path(__file__).resolv
 - **`paper/main_review.pdf`** (`main_review.tex` + `manuscript_body.tex`): Double-spaced, line-numbered *Computers and Electronics in Agriculture* (`elsarticle [review]`) submission PDF.
 - **`paper/main.pdf`** (`main.tex` + `manuscript_body.tex`): Compact single-spaced preprint (`elsarticle [preprint]`) suitable for bioRxiv / personal review.
 - **`paper/supplement.pdf`** (`supplement.tex`): Standalone Supplementary Material (Tables S1–S6, Figs. S1–S4, Supplementary Note S1).
-- **`paper/highlights.txt`**: Standalone Elsevier Highlights (5 bullets, each strictly ≤ 85 characters including spaces).
+- **`paper/Highlights.docx` / `highlights.txt`**: Standalone Elsevier Highlights (5 bullets, each strictly ≤ 85 characters including spaces) for separate upload under the `Highlights` file category.
 - **`paper/graphical_abstract.png` / `.pdf`**: 300-DPI Elsevier Graphical Abstract (190 × 98 mm).
 - **`paper/cover_letter.pdf` / `.txt`**: Cover letter to the Editor-in-Chief of COMPAG with four suggested independent reviewers.
 
